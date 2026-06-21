@@ -52,7 +52,7 @@ export default function Preloader() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            Mariam Ghaly — Architecture
+            Mariam Ghaly Studio
           </motion.span>
 
           <div className="flex items-end justify-between">

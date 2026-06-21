@@ -4,23 +4,17 @@ import { Reveal, RevealLines } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with the Mariam Ghaly studio — new projects, press and general enquiries, in Cairo and Lisbon.",
+    "Get in touch with Mariam Ghaly Studio — collaborations, spatial concepts, event environments, exhibitions, activations, and creative direction inquiries.",
 };
 
 const enquiries = [
-  { label: "New projects", email: "studio@mariamghaly.com" },
-  { label: "Press", email: "press@mariamghaly.com" },
-  { label: "Careers", email: "careers@mariamghaly.com" },
+  { label: "General enquiries", email: "mariammghaly@gmail.com" },
 ];
 
 const offices = [
   {
     city: "Cairo",
-    lines: ["14 Sharia Qasr el-Nil", "Downtown, Cairo 11511", "Egypt"],
-  },
-  {
-    city: "Lisbon",
-    lines: ["Rua das Flores 22", "1200-195 Lisboa", "Portugal"],
+    lines: ["Egypt"],
   },
 ];
 
@@ -30,8 +24,15 @@ export default function ContactPage() {
       <section className="flex-1 px-6 pb-20 pt-36 md:px-10 md:pb-24 md:pt-48">
         <p className="label text-stone">Contact</p>
         <h1 className="display mt-6 text-[13vw] leading-[0.9] md:text-[8.5vw]">
-          <RevealLines lines={["Say hello."]} />
+          <RevealLines lines={["Let's create a", "space with a story."]} />
         </h1>
+        <Reveal delay={0.2}>
+          <p className="mt-8 max-w-lg text-base leading-relaxed text-ink-soft">
+            For collaborations, spatial concepts, event environments,
+            exhibitions, activations, and creative direction inquiries, reach
+            out.
+          </p>
+        </Reveal>
 
         <div className="mt-20 grid grid-cols-1 gap-12 md:mt-32 md:grid-cols-12">
           <div className="md:col-span-6">
@@ -77,12 +78,12 @@ export default function ContactPage() {
         <div className="label flex flex-col gap-2 text-stone md:flex-row md:items-center md:justify-between">
           <span>© {new Date().getFullYear()} Mariam Ghaly Studio</span>
           <a
-            href="mailto:studio@mariamghaly.com"
+            href="mailto:mariammghaly@gmail.com"
             className="text-ink underline-offset-4 hover:underline"
           >
-            studio@mariamghaly.com
+            mariammghaly@gmail.com
           </a>
-          <span>+20 2 1234 5678</span>
+          <span>@mariamghalys</span>
         </div>
       </footer>
     </main>

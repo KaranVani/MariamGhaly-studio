@@ -6,38 +6,38 @@ import { Reveal, RevealLines } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Studio",
   description:
-    "About the Mariam Ghaly studio — an architecture practice working between Cairo and Lisbon, its philosophy, services and team.",
+    "About Mariam Ghaly Studio — a multidisciplinary design studio in Cairo working across spatial design, exhibitions, events, brand environments, and creative direction.",
 };
 
 const services = [
   {
     n: "01",
-    title: "Architecture",
-    body: "Full architectural services from concept through construction, for private, cultural and public clients.",
+    title: "Spatial Design",
+    body: "Concepts for events, exhibitions, activations, installations, product launches, and temporary environments.",
   },
   {
     n: "02",
-    title: "Interiors",
-    body: "Spatial and interior design conceived as one continuous gesture with the building that contains it.",
+    title: "Exhibition & Museum Design",
+    body: "Narrative-led spaces for cultural projects, archival stories, timelines, immersive rooms, and object-based experiences.",
   },
   {
     n: "03",
-    title: "Master planning",
-    body: "Urban and landscape strategies that frame how a place grows, gathers and endures over time.",
+    title: "Creative Direction",
+    body: "Story, mood, visual language, guest journey, and overall experience direction from concept to presentation.",
   },
   {
     n: "04",
-    title: "Research",
-    body: "Material and climatic studies — vernacular intelligence translated into a contemporary practice.",
+    title: "Brand Environments",
+    body: "Launch events, facility visits, media walls, stages, photo moments, entrance experiences, and branded spatial systems.",
+  },
+  {
+    n: "05",
+    title: "Visual Presentations",
+    body: "Concept decks, pitch presentations, render direction, moodboards, project descriptions, and client-facing storytelling.",
   },
 ];
 
-const team = [
-  { name: "Mariam Ghaly", role: "Founder, Principal" },
-  { name: "Tomás Ferreira", role: "Associate Architect" },
-  { name: "Leila Hassan", role: "Project Architect" },
-  { name: "Joana Pires", role: "Designer" },
-];
+const team = [{ name: "Mariam Ghaly", role: "Founder, Creative Director" }];
 
 export default function StudioPage() {
   return (
@@ -46,7 +46,7 @@ export default function StudioPage() {
         <p className="label text-stone">The studio</p>
         <h1 className="display mt-6 text-[12vw] leading-[0.92] md:text-[6.5vw]">
           <RevealLines
-            lines={["An architecture", "of restraint,", "rooted in place."]}
+            lines={["A warm, multidisciplinary", "design studio for spaces,", "stories, and experiences."]}
           />
         </h1>
       </section>
@@ -65,20 +65,26 @@ export default function StudioPage() {
           <h2 className="display text-3xl leading-[1.1] md:text-[2.8vw]">
             <RevealLines
               lines={[
-                "Founded in 2014, the studio works",
-                "slowly and deliberately, taking on a",
-                "handful of projects at a time.",
+                "Mariam Ghaly Studio is led by",
+                "Mariam Ghaly, an architect, spatial",
+                "designer, and creative director.",
               ]}
             />
           </h2>
           <Reveal delay={0.2}>
             <p className="mt-10 max-w-2xl text-base leading-relaxed text-ink-soft">
-              We believe architecture is an act of care — for the land it sits
-              on, the materials it is made from, and the lives it shelters. Our
-              buildings favour mass over surface, daylight over decoration, and
-              detail that rewards a second look. Whether a desert school or a
-              coastal house, the ambition is the same: to make something quiet,
-              honest and built to last.
+              With a background in Architecture and Urban Design from Nile
+              University and an exchange at ETSAB UPC Barcelona, Mariam&rsquo;s
+              work is grounded in spatial thinking, atmosphere, and human
+              experience. The studio approaches every project as a world to be
+              built — before thinking about form, we think about feeling: what
+              the audience should sense, how they should move, where the story
+              begins, and what moment they should remember. From there, the
+              work develops into spatial concepts, guest journeys, scenographic
+              structures, material palettes, lighting direction, visual
+              systems, and presentation narratives. The result is work that
+              feels intentional, immersive, and personal — designed not only to
+              look good, but to hold meaning.
             </p>
           </Reveal>
         </div>

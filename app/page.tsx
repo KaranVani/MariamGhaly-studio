@@ -7,10 +7,10 @@ import { Reveal, RevealLines } from "@/components/Reveal";
 import { projects } from "@/lib/projects";
 
 const stats = [
-  { value: "2014", label: "Founded" },
-  { value: "42", label: "Projects" },
-  { value: "9", label: "Awards" },
-  { value: "2", label: "Studios" },
+  { value: "Architecture", label: "as structure" },
+  { value: "Events", label: "as atmosphere" },
+  { value: "Museums", label: "as memory" },
+  { value: "Brands", label: "as experience" },
 ];
 
 export default function Home() {
@@ -22,24 +22,25 @@ export default function Home() {
       <section className="px-6 py-24 md:px-10 md:py-40">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <p className="label col-span-12 text-stone md:col-span-3">
-            (01) — Practice
+            (01) — Studio
           </p>
           <div className="col-span-12 md:col-span-9">
             <h2 className="display text-4xl leading-[1.05] md:text-[3.6vw]">
               <RevealLines
                 lines={[
-                  "We design buildings that age with",
-                  "grace — attentive to light, material",
-                  "and the quiet rituals of daily life.",
+                  "A studio for",
+                  "spatial",
+                  "stories.",
                 ]}
               />
             </h2>
             <Reveal delay={0.2}>
               <p className="mt-10 max-w-xl text-base leading-relaxed text-ink-soft">
-                Mariam Ghaly is an architecture and spatial design studio working
-                between Cairo and Lisbon. Each project begins with the landscape
-                and the people who will inhabit it, resolving into a clear,
-                durable architecture made to last generations.
+                Mariam Ghaly Studio sits between architecture, event design,
+                exhibition design, and visual storytelling. The work is not
+                limited to one scale or format — it can become a museum room, a
+                product reveal, a brand environment, a cultural installation, a
+                stage, a graphic system, or a complete guest journey.
               </p>
             </Reveal>
           </div>
@@ -60,7 +61,7 @@ export default function Home() {
         <div className="mb-12 flex items-end justify-between md:mb-16">
           <h2 className="display text-3xl md:text-5xl">
             <span className="label mb-4 block text-stone">(02) — Selected work</span>
-            Recent projects
+            Spatial stories
           </h2>
           <Link
             href="/work"

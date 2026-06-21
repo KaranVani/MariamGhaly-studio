@@ -36,7 +36,7 @@ export default function Navigation() {
             href="/"
             className="display text-lg leading-none tracking-tight md:text-xl"
           >
-            Mariam Ghaly
+            Mariam Ghaly Studio
           </Link>
 
           <ul className="hidden items-center gap-10 md:flex">
@@ -100,7 +100,7 @@ export default function Navigation() {
               ))}
             </ul>
             <div className="label flex justify-between text-bone/50">
-              <span>Cairo — Lisbon</span>
+              <span>Cairo</span>
               <span>©{new Date().getFullYear()}</span>
             </div>
           </motion.div>

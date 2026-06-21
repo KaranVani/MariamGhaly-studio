@@ -21,15 +21,15 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://mariamghaly.com"),
   title: {
-    default: "Mariam Ghaly — Architecture & Spatial Design",
-    template: "%s — Mariam Ghaly",
+    default: "Mariam Ghaly Studio — Multidisciplinary Design Studio",
+    template: "%s — Mariam Ghaly Studio",
   },
   description:
-    "Mariam Ghaly is an architecture and spatial design studio working between Cairo and Lisbon, making quiet, enduring buildings rooted in place, light and material.",
+    "Mariam Ghaly Studio is a multidisciplinary design studio based in Cairo, creating spaces, experiences, and visual worlds rooted in story.",
   openGraph: {
-    title: "Mariam Ghaly — Architecture & Spatial Design",
+    title: "Mariam Ghaly Studio — Multidisciplinary Design Studio",
     description:
-      "An architecture studio working between Cairo and Lisbon — quiet, enduring buildings rooted in place, light and material.",
+      "A Cairo-based studio working across spatial design, exhibitions, events, brand environments, and creative direction.",
     type: "website",
   },
 };

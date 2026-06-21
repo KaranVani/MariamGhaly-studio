@@ -5,7 +5,7 @@ import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 
 const ease = [0.16, 1, 0.3, 1] as const;
-const headline = ["Spaces that", "hold the", "weight of time."];
+const headline = ["Designing spaces that", "people can feel, move", "through, and remember."];
 
 export default function Hero() {
   const ref = useRef<HTMLDivElement>(null);
@@ -44,7 +44,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 1.6, duration: 1 }}
         >
-          Architecture &amp; Spatial Design — Cairo / Lisbon
+          Multidisciplinary Design Studio — Cairo
         </motion.p>
 
         <h1 className="display text-[14vw] leading-[0.92] md:text-[8.5vw]">

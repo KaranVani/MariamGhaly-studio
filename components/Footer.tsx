@@ -2,9 +2,7 @@ import Link from "next/link";
 import { Reveal } from "./Reveal";
 
 const socials = [
-  { label: "Instagram", href: "https://instagram.com" },
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "ArchDaily", href: "https://archdaily.com" },
+  { label: "Instagram", href: "https://instagram.com/mariamghalys" },
 ];
 
 export default function Footer() {
@@ -19,9 +17,9 @@ export default function Footer() {
               data-cursor="Email"
               className="display mt-4 block text-[12vw] leading-[0.9] md:text-[7vw]"
             >
-              Let&rsquo;s build
+              Let&rsquo;s create
               <br />
-              something lasting.
+              a space with a story.
             </Link>
           </Reveal>
         </div>
@@ -30,14 +28,7 @@ export default function Footer() {
           <div>
             <p className="label text-stone">Studio</p>
             <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-              14 Sharia Qasr el-Nil
-              <br />
               Cairo, Egypt
-            </p>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-              Rua das Flores 22
-              <br />
-              Lisbon, Portugal
             </p>
           </div>
           <div>
@@ -45,10 +36,10 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               <li>
                 <a
-                  href="mailto:studio@mariamghaly.com"
+                  href="mailto:mariammghaly@gmail.com"
                   className="text-sm text-ink-soft underline-offset-4 hover:underline"
                 >
-                  studio@mariamghaly.com
+                  mariammghaly@gmail.com
                 </a>
               </li>
               {socials.map((s) => (
@@ -70,7 +61,7 @@ export default function Footer() {
 
       <div className="label mt-16 flex flex-col gap-2 border-t border-line/60 pt-6 text-stone md:flex-row md:items-center md:justify-between">
         <span>© {new Date().getFullYear()} Mariam Ghaly Studio</span>
-        <span>Architecture &amp; Spatial Design</span>
+        <span>Multidisciplinary Design Studio</span>
         <span>Designed in Cairo</span>
       </div>
     </footer>
