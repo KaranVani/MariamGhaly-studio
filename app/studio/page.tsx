@@ -6,7 +6,7 @@ import { Reveal, RevealLines } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Studio",
   description:
-    "About Mariam Ghaly Studio — a multidisciplinary design studio in Cairo working across spatial design, exhibitions, events, brand environments, and creative direction.",
+    "About Mariam Ghaly Studio: a multidisciplinary design studio in Cairo working across spatial design, exhibitions, events, brand environments, and creative direction.",
 };
 
 const services = [
@@ -37,8 +37,6 @@ const services = [
   },
 ];
 
-const team = [{ name: "Mariam Ghaly", role: "Founder, Creative Director" }];
-
 export default function StudioPage() {
   return (
     <main>
@@ -52,8 +50,8 @@ export default function StudioPage() {
       </section>
 
       <ParallaxImage
-        src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2200&q=80"
-        alt="The studio's material palette"
+        src="/studio/d5.jpg"
+        alt="Rendered view of a Mariam Ghaly Studio project"
         className="h-[60vh] md:h-[90vh]"
         sizes="100vw"
         priority
@@ -77,13 +75,13 @@ export default function StudioPage() {
               University and an exchange at ETSAB UPC Barcelona, Mariam&rsquo;s
               work is grounded in spatial thinking, atmosphere, and human
               experience. The studio approaches every project as a world to be
-              built — before thinking about form, we think about feeling: what
+              built. Before thinking about form, we think about feeling: what
               the audience should sense, how they should move, where the story
               begins, and what moment they should remember. From there, the
               work develops into spatial concepts, guest journeys, scenographic
               structures, material palettes, lighting direction, visual
               systems, and presentation narratives. The result is work that
-              feels intentional, immersive, and personal — designed not only to
+              feels intentional, immersive, and personal, designed not only to
               look good, but to hold meaning.
             </p>
           </Reveal>
@@ -107,25 +105,6 @@ export default function StudioPage() {
             </Reveal>
           ))}
         </div>
-      </section>
-
-      {/* Team */}
-      <section className="border-t border-line/60 px-6 py-20 md:px-10 md:py-32">
-        <h2 className="display mb-10 text-3xl md:mb-16 md:text-5xl">
-          <span className="label mb-4 block text-stone">People</span>
-          The team
-        </h2>
-        <ul className="border-t border-line/60">
-          {team.map((m) => (
-            <li
-              key={m.name}
-              className="flex items-baseline justify-between border-b border-line/60 py-6"
-            >
-              <span className="display text-2xl md:text-4xl">{m.name}</span>
-              <span className="label text-stone">{m.role}</span>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <Footer />

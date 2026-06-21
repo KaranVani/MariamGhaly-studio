@@ -7,7 +7,7 @@ import { projects } from "@/lib/projects";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected work by Mariam Ghaly Studio — cultural experiences, product launches, brand activations, event environments, and spatial storytelling.",
+    "Selected work by Mariam Ghaly Studio: cultural experiences, product launches, brand activations, event environments, and spatial storytelling.",
 };
 
 export default function WorkPage() {
@@ -22,7 +22,7 @@ export default function WorkPage() {
           <p className="mt-8 max-w-lg text-base leading-relaxed text-ink-soft">
             Selected work across cultural experiences, product launches, brand
             activations, event environments, and spatial storytelling. Each
-            project is treated as its own world — with its own rhythm, visual
+            project is treated as its own world, with its own rhythm, visual
             language, guest journey, and emotional core.
           </p>
         </Reveal>

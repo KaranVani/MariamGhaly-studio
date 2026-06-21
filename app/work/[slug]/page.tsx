@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import ParallaxImage from "@/components/ParallaxImage";
+import ProjectCover from "@/components/ProjectCover";
+import ProjectGallery from "@/components/ProjectGallery";
 import { Reveal, RevealLines } from "@/components/Reveal";
 import { projects, getProject, getNextProject } from "@/lib/projects";
 
@@ -46,7 +47,7 @@ export default async function ProjectPage({
       {/* Title */}
       <section className="px-6 pb-12 pt-36 md:px-10 md:pb-16 md:pt-48">
         <p className="label text-stone">
-          {project.index} — {project.category}
+          {project.index} · {project.category}
         </p>
         <h1 className="display mt-6 text-[13vw] leading-[0.9] md:text-[8vw]">
           <RevealLines lines={[project.title]} />
@@ -59,13 +60,11 @@ export default async function ProjectPage({
       </section>
 
       {/* Cover */}
-      <ParallaxImage
-        src={project.cover}
-        alt={project.title}
+      <ProjectCover
+        cover={project.cover}
+        coverVideo={project.coverVideo}
+        title={project.title}
         className="h-[60vh] md:h-[100vh]"
-        sizes="100vw"
-        priority
-        amount={10}
       />
 
       {/* Description + meta */}
@@ -91,28 +90,7 @@ export default async function ProjectPage({
       </section>
 
       {/* Gallery */}
-      <section className="flex flex-col gap-4 px-6 pb-24 md:gap-6 md:px-10 md:pb-32">
-        <ParallaxImage
-          src={project.gallery[0]}
-          alt={`${project.title} — detail`}
-          className="h-[60vh] md:h-[88vh]"
-          sizes="100vw"
-        />
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6">
-          <ParallaxImage
-            src={project.gallery[1]}
-            alt={`${project.title} — detail`}
-            className="h-[50vh] md:h-[70vh]"
-            sizes="(max-width: 768px) 100vw, 50vw"
-          />
-          <ParallaxImage
-            src={project.gallery[2]}
-            alt={`${project.title} — detail`}
-            className="h-[50vh] md:mt-24 md:h-[70vh]"
-            sizes="(max-width: 768px) 100vw, 50vw"
-          />
-        </div>
-      </section>
+      <ProjectGallery items={project.gallery} title={project.title} nextSlug={next.slug} />
 
       {/* Next project */}
       <Link

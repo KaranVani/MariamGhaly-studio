@@ -21,13 +21,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://mariamghaly.com"),
   title: {
-    default: "Mariam Ghaly Studio — Multidisciplinary Design Studio",
-    template: "%s — Mariam Ghaly Studio",
+    default: "Mariam Ghaly Studio · Multidisciplinary Design Studio",
+    template: "%s · Mariam Ghaly Studio",
   },
   description:
     "Mariam Ghaly Studio is a multidisciplinary design studio based in Cairo, creating spaces, experiences, and visual worlds rooted in story.",
   openGraph: {
-    title: "Mariam Ghaly Studio — Multidisciplinary Design Studio",
+    title: "Mariam Ghaly Studio · Multidisciplinary Design Studio",
     description:
       "A Cairo-based studio working across spatial design, exhibitions, events, brand environments, and creative direction.",
     type: "website",

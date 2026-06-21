@@ -24,8 +24,8 @@ export default function Hero() {
     >
       <motion.div style={{ y: imgY }} className="absolute inset-0 z-0 scale-110">
         <Image
-          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2200&q=80"
-          alt="Concrete architecture against an open sky"
+          src="/home/entrance.jpg"
+          alt="Entrance to a Mariam Ghaly Studio project"
           fill
           priority
           sizes="100vw"
@@ -44,7 +44,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 1.6, duration: 1 }}
         >
-          Multidisciplinary Design Studio — Cairo
+          Multidisciplinary Design Studio · Cairo
         </motion.p>
 
         <h1 className="display text-[14vw] leading-[0.92] md:text-[8.5vw]">

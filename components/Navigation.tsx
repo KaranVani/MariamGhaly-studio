@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -32,11 +33,15 @@ export default function Navigation() {
     <>
       <header className="fixed inset-x-0 top-0 z-[150] mix-blend-difference">
         <nav className="flex items-center justify-between px-6 py-5 text-bone md:px-10 md:py-7">
-          <Link
-            href="/"
-            className="display text-lg leading-none tracking-tight md:text-xl"
-          >
-            Mariam Ghaly Studio
+          <Link href="/" aria-label="Mariam Ghaly Studio" className="block">
+            <Image
+              src="/brand/logo.png"
+              alt="Mariam Ghaly Studio"
+              width={120}
+              height={120}
+              priority
+              className="h-9 w-9 invert md:h-11 md:w-11"
+            />
           </Link>
 
           <ul className="hidden items-center gap-10 md:flex">

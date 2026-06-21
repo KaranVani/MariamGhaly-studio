@@ -22,7 +22,7 @@ export default function Home() {
       <section className="px-6 py-24 md:px-10 md:py-40">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <p className="label col-span-12 text-stone md:col-span-3">
-            (01) — Studio
+            (01) · Studio
           </p>
           <div className="col-span-12 md:col-span-9">
             <h2 className="display text-4xl leading-[1.05] md:text-[3.6vw]">
@@ -38,7 +38,7 @@ export default function Home() {
               <p className="mt-10 max-w-xl text-base leading-relaxed text-ink-soft">
                 Mariam Ghaly Studio sits between architecture, event design,
                 exhibition design, and visual storytelling. The work is not
-                limited to one scale or format — it can become a museum room, a
+                limited to one scale or format. It can become a museum room, a
                 product reveal, a brand environment, a cultural installation, a
                 stage, a graphic system, or a complete guest journey.
               </p>
@@ -49,8 +49,8 @@ export default function Home() {
 
       {/* Full-bleed image */}
       <ParallaxImage
-        src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=2200&q=80"
-        alt="Interior bathed in directional daylight"
+        src="/home/axonometric.jpg"
+        alt="Axonometric drawing of a Mariam Ghaly Studio project"
         className="h-[70vh] md:h-[92vh]"
         sizes="100vw"
         amount={14}
@@ -60,7 +60,7 @@ export default function Home() {
       <section className="px-6 py-24 md:px-10 md:py-40">
         <div className="mb-12 flex items-end justify-between md:mb-16">
           <h2 className="display text-3xl md:text-5xl">
-            <span className="label mb-4 block text-stone">(02) — Selected work</span>
+            <span className="label mb-4 block text-stone">(02) · Selected work</span>
             Spatial stories
           </h2>
           <Link

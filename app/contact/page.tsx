@@ -4,7 +4,7 @@ import { Reveal, RevealLines } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Mariam Ghaly Studio — collaborations, spatial concepts, event environments, exhibitions, activations, and creative direction inquiries.",
+    "Get in touch with Mariam Ghaly Studio: collaborations, spatial concepts, event environments, exhibitions, activations, and creative direction inquiries.",
 };
 
 const enquiries = [
