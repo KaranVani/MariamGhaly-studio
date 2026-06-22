@@ -65,6 +65,8 @@ export default async function ProjectPage({
         coverVideo={project.coverVideo}
         title={project.title}
         className="h-[60vh] md:h-[100vh]"
+        vertical={project.coverVertical}
+        audio={project.coverAudio}
       />
 
       {/* Description + meta */}
@@ -88,6 +90,46 @@ export default async function ProjectPage({
           ))}
         </div>
       </section>
+
+      {/* Included projects */}
+      {project.includedProjects && (
+        <section className="border-t border-line/60 px-6 py-20 md:px-10 md:py-32">
+          <h2 className="display mb-10 text-3xl md:mb-16 md:text-5xl">Included projects</h2>
+          <div className="divide-y divide-line/60 border-t border-line/60">
+            {project.includedProjects.map((sub, i) => (
+              <Reveal key={sub.index} delay={i * 0.08} as="div">
+                <div className="grid grid-cols-1 gap-6 py-12 md:grid-cols-12 md:gap-10">
+                  <div className="md:col-span-4">
+                    <p className="label text-stone">{sub.index}</p>
+                    <h3 className="display mt-3 text-2xl md:text-3xl">{sub.title}</h3>
+                    <p className="label mt-3 text-ink-soft">{sub.category}</p>
+                  </div>
+                  <div className="md:col-span-7 md:col-start-6">
+                    {sub.description.map((para, j) => (
+                      <p key={j} className="mb-5 text-base leading-relaxed text-ink-soft">
+                        {para}
+                      </p>
+                    ))}
+                    {sub.note && (
+                      <p className="mb-5 text-sm italic leading-relaxed text-stone">{sub.note}</p>
+                    )}
+                    {sub.credits && (
+                      <dl className="mt-6 space-y-2 border-t border-line/60 pt-6">
+                        {sub.credits.map((c) => (
+                          <div key={c.role} className="flex flex-col gap-1 text-sm sm:flex-row sm:gap-3">
+                            <dt className="label shrink-0 text-stone">{c.role}</dt>
+                            <dd className="text-ink-soft">{c.names}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    )}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Gallery */}
       <ProjectGallery items={project.gallery} title={project.title} nextSlug={next.slug} />

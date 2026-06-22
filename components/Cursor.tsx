@@ -41,7 +41,7 @@ export default function Cursor() {
   return (
     <motion.div
       aria-hidden
-      className="pointer-events-none fixed left-0 top-0 z-[200] flex items-center justify-center rounded-full"
+      className="pointer-events-none fixed left-0 top-0 z-[250] flex items-center justify-center rounded-full"
       style={{ x: sx, y: sy, translateX: "-50%", translateY: "-50%" }}
     >
       <motion.div

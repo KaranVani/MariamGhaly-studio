@@ -4,6 +4,15 @@ export type GalleryItem = {
   alt: string;
 };
 
+export type IncludedProject = {
+  index: string;
+  title: string;
+  category: string;
+  description: string[];
+  note?: string;
+  credits?: { role: string; names: string }[];
+};
+
 export type Project = {
   slug: string;
   index: string;
@@ -17,6 +26,9 @@ export type Project = {
   description: string[];
   cover: string;
   coverVideo?: string;
+  coverVertical?: boolean;
+  coverAudio?: boolean;
+  includedProjects?: IncludedProject[];
   gallery: GalleryItem[];
 };
 
@@ -35,7 +47,7 @@ export const projects: Project[] = [
     index: "01",
     title: "50 Years of Yousra",
     category: "Museum Experience · Exhibition Design",
-    year: "2024",
+    year: "2025",
     location: "El Gouna Film Festival, Egypt",
     client: "El Gouna Film Festival",
     status: "Completed",
@@ -72,7 +84,7 @@ export const projects: Project[] = [
     index: "03",
     title: "OPPO Phone Reveal",
     category: "Product Launch · Spatial Design",
-    year: "2023",
+    year: "2026",
     location: "Cairo, Egypt",
     client: "OPPO",
     status: "Completed",
@@ -87,11 +99,87 @@ export const projects: Project[] = [
     gallery: gallery("oppo-phone-reveal", "OPPO Phone Reveal", 9),
   },
   {
-    slug: "libyan-aviation-experience-museum",
+    slug: "grand-egyptian-museum-design-commissions",
     index: "04",
+    title: "Grand Egyptian Museum Design Commissions",
+    category: "Cultural Design · Visual Storytelling · Educational Experiences",
+    year: "2024–2026",
+    location: "Grand Egyptian Museum, Giza",
+    client: "Grand Egyptian Museum",
+    status: "Completed",
+    excerpt:
+      "A series of design commissions for the Grand Egyptian Museum, developed across cultural programming, educational experiences, visual systems, and public-facing museum content.",
+    description: [
+      "A series of design commissions for the Grand Egyptian Museum, developed across cultural programming, educational experiences, visual systems, and public-facing museum content.",
+      "The work spans from interactive technology and AI-driven storytelling to family programming, children's educational material, talk visuals, and infographic panels. Across the commissions, the design approach focuses on making museum content feel accessible, engaging, and visually memorable, translating historical, seasonal, and cultural themes into clear experiences for different audiences.",
+      "Rather than treating each commission as a separate graphic task, the work approached GEM as a living cultural environment: a place where heritage, education, technology, and public engagement can meet through thoughtful design.",
+    ],
+    cover: media("gem-hackathon", "cover.jpg"),
+    coverVideo: media("gem-hackathon", "cover.mp4"),
+    coverVertical: true,
+    coverAudio: true,
+    includedProjects: [
+      {
+        index: "02.1",
+        title: "GEM AI Time Machine Hackathon",
+        category: "Hackathon · Interactive Concept · AI Experience",
+        description: [
+          "An award-winning interactive concept developed during the GEM AI Time Machine Hackathon, exploring how artificial intelligence can be used to reimagine museum engagement and bring historical storytelling closer to contemporary audiences.",
+          "The project proposed a time-travel-inspired digital experience where visitors could interact with Egyptian history through a more personal, immersive, and accessible format. The concept combined museum learning, AI tools, and experience design to create a bridge between heritage and future-facing technology.",
+        ],
+        note: "Further integrations were animated photo added for the Children's Museum.",
+        credits: [
+          { role: "Design", names: "Mariam Ghaly" },
+          {
+            role: "Coding and Deployment",
+            names: "Rodyna Amr · Momen El Hoshary · Kareem Sinbel · Ezzat Mohammed · Anas Ahmed · Alaa Khalaf · Yousef Nasr",
+          },
+        ],
+      },
+      {
+        index: "02.2",
+        title: "GEM Family Day Infographic Panels (Shemu)",
+        category: "Infographic Design · Family Programming · Museum Education",
+        description: [
+          "A set of infographic panels designed for GEM's Family Day programming around Shemu, the ancient Egyptian harvest season.",
+          "The panels were created to make historical and seasonal content approachable for families and younger audiences, using clear visual hierarchy, warm storytelling, and accessible educational graphics. The design balanced museum credibility with a lighter, more engaging tone suited for public programming.",
+        ],
+      },
+    ],
+    gallery: [
+      ...gallery("gem-hackathon", "GEM AI Time Machine Hackathon", 13),
+      ...gallery("gem-family-day", "GEM Family Day Infographic Panels", 21),
+      {
+        type: "video",
+        src: media("gem-family-day", "gallery/video-01.mp4"),
+        alt: "GEM Family Day Infographic Panels, gallery video",
+      },
+    ],
+  },
+  {
+    slug: "barcelona-experiential-art-museum",
+    index: "05",
+    title: "Barcelona Experiential Art Museum",
+    category: "Museum Concept · Spatial Design",
+    year: "2024",
+    location: "Barcelona, Spain",
+    client: "Concept",
+    status: "Concept",
+    excerpt:
+      "A concept for an experiential art museum in Barcelona, exploring immersive rooms and sensory installations as a new way to encounter art.",
+    description: [
+      "A concept for an experiential art museum in Barcelona, exploring immersive rooms and sensory installations as a new way to encounter art.",
+      "Developed during an exchange in Barcelona, the concept reimagines the museum as a sequence of atmospheric, sensory environments rather than static galleries, inviting visitors to feel each piece as much as view it.",
+    ],
+    cover: media("barcelona-experiential-art-museum", "cover.jpg"),
+    gallery: gallery("barcelona-experiential-art-museum", "Barcelona Experiential Art Museum", 7),
+  },
+  {
+    slug: "libyan-aviation-experience-museum",
+    index: "06",
     title: "Libyan Aviation Experience Museum",
     category: "Museum Concept · Spatial Storytelling",
-    year: "2023",
+    year: "2026",
     location: "Libya",
     client: "Concept",
     status: "Concept",
@@ -106,10 +194,10 @@ export const projects: Project[] = [
   },
   {
     slug: "dhl-ceo-facility-visit",
-    index: "05",
+    index: "07",
     title: "DHL CEO Facility Visit",
     category: "Corporate Experience · Branded Environment",
-    year: "2022",
+    year: "2026",
     location: "Egypt",
     client: "DHL",
     status: "Completed",
@@ -125,10 +213,10 @@ export const projects: Project[] = [
   },
   {
     slug: "youtube-creator-collective-world-cup-watch-party",
-    index: "06",
+    index: "08",
     title: "YouTube Creator Collective World Cup Watch Party",
     category: "Event Experience · Brand Activation",
-    year: "2022",
+    year: "2026",
     location: "Egypt",
     client: "YouTube Creator Collective",
     status: "Completed",
@@ -147,7 +235,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ritz-carlton-wedding",
-    index: "07",
+    index: "09",
     title: "Ritz Carlton Wedding",
     category: "Event Design · Wedding Experience",
     year: "2026",
@@ -161,14 +249,15 @@ export const projects: Project[] = [
       "From floral direction and table styling to lighting and stage design, the concept was built around mood and detail, creating a celebration that felt personal, elegant, and true to the couple's story.",
     ],
     cover: media("ritz-carlton-wedding", "cover.jpg"),
+    coverVideo: media("ritz-carlton-wedding", "cover.mp4"),
     gallery: gallery("ritz-carlton-wedding", "Ritz Carlton Wedding", 11),
   },
   {
     slug: "madaar-signing-ceremony",
-    index: "08",
+    index: "10",
     title: "Madaar Signing Ceremony",
     category: "Corporate Event · Spatial Design",
-    year: "2026",
+    year: "2025",
     location: "Egypt",
     client: "Madaar",
     status: "Completed",
@@ -184,7 +273,7 @@ export const projects: Project[] = [
   },
   {
     slug: "hassan-allam-booth",
-    index: "09",
+    index: "11",
     title: "Hassan Allam Booth",
     category: "Exhibition Booth · Brand Environment",
     year: "2025",
@@ -202,10 +291,10 @@ export const projects: Project[] = [
   },
   {
     slug: "arkas-booth",
-    index: "10",
+    index: "12",
     title: "Arkas Booth",
     category: "Exhibition Booth · Brand Environment",
-    year: "2026",
+    year: "2025",
     location: "Egypt",
     client: "Arkas",
     status: "Completed",

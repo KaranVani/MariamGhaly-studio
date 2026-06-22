@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
@@ -20,15 +20,18 @@ export default function ProjectGallery({
 }) {
   const router = useRouter();
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const direction = useRef(1);
 
   const close = useCallback(() => setOpenIndex(null), []);
   const isLast = openIndex === items.length - 1;
 
   const goPrev = useCallback(() => {
+    direction.current = -1;
     setOpenIndex((i) => (i !== null && i > 0 ? i - 1 : i));
   }, []);
 
   const goNext = useCallback(() => {
+    direction.current = 1;
     setOpenIndex((i) => {
       if (i === null) return i;
       if (i < items.length - 1) return i + 1;
@@ -46,19 +49,15 @@ export default function ProjectGallery({
       if (e.key === "ArrowRight") goNext();
     };
     window.addEventListener("keydown", onKey);
-    const id = requestAnimationFrame(() => {
-      document
-        .getElementById(`gallery-item-${openIndex}`)
-        ?.scrollIntoView({ block: "start" });
-    });
     return () => {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", onKey);
-      cancelAnimationFrame(id);
     };
   }, [openIndex, close, goPrev, goNext]);
 
   if (!items.length) return null;
+
+  const current = openIndex !== null ? items[openIndex] : null;
 
   return (
     <section className="border-t border-line/60 px-6 py-20 md:px-10 md:py-32">
@@ -97,18 +96,18 @@ export default function ProjectGallery({
       </div>
 
       <AnimatePresence>
-        {openIndex !== null && (
+        {current && (
           <motion.div
-            className="fixed inset-0 z-[200] flex flex-col bg-ink/97 backdrop-blur"
+            className="fixed inset-0 z-[200] flex flex-col overflow-hidden bg-ink/97 backdrop-blur"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35, ease }}
             onClick={close}
           >
-            <div className="flex items-center justify-between px-6 py-5 text-bone md:px-10 md:py-7">
+            <div className="flex shrink-0 items-center justify-between px-6 py-5 text-bone md:px-10 md:py-7">
               <span className="label">
-                {title} · {openIndex + 1} / {items.length}
+                {title} · {openIndex! + 1} / {items.length}
               </span>
               <button
                 type="button"
@@ -121,7 +120,7 @@ export default function ProjectGallery({
               </button>
             </div>
 
-            {openIndex > 0 && (
+            {openIndex! > 0 && (
               <button
                 type="button"
                 onClick={(e) => {
@@ -130,7 +129,7 @@ export default function ProjectGallery({
                 }}
                 data-cursor="Prev"
                 aria-label="Previous image"
-                className="label fixed left-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-bone/70 transition-colors hover:text-bone md:left-8"
+                className="fixed left-2 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-bone/20 text-bone/70 transition-colors duration-300 hover:border-bone hover:bg-bone hover:text-ink md:left-8"
               >
                 <span aria-hidden className="text-2xl">←</span>
               </button>
@@ -144,43 +143,43 @@ export default function ProjectGallery({
               }}
               data-cursor={isLast ? "Next" : undefined}
               aria-label={isLast ? "Go to next project" : "Next image"}
-              className="label fixed right-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-bone/70 transition-colors hover:text-bone md:right-8"
+              className="fixed right-2 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-bone/20 text-bone/70 transition-colors duration-300 hover:border-bone hover:bg-bone hover:text-ink md:right-8"
             >
               <span aria-hidden className="text-2xl">→</span>
             </button>
 
             <div
-              className="flex-1 overflow-y-auto px-6 pb-16 md:px-10"
+              className="relative flex flex-1 items-center justify-center overflow-hidden px-16 py-6 md:px-24"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="mx-auto flex max-w-4xl flex-col gap-6 md:gap-10">
-                {items.map((item, i) => (
-                  <div
-                    key={item.src}
-                    id={`gallery-item-${i}`}
-                    className="relative w-full overflow-hidden bg-ink-soft/10"
-                    style={{ scrollMarginTop: "6rem" }}
-                  >
-                    {item.type === "video" ? (
-                      <video
-                        src={item.src}
-                        controls
-                        playsInline
-                        className="h-auto w-full"
-                      />
-                    ) : (
-                      <Image
-                        src={item.src}
-                        alt={item.alt}
-                        width={1600}
-                        height={1067}
-                        sizes="(max-width: 768px) 100vw, 800px"
-                        className="h-auto w-full object-contain"
-                      />
-                    )}
-                  </div>
-                ))}
-              </div>
+              <AnimatePresence mode="wait" custom={direction.current}>
+                <motion.div
+                  key={openIndex}
+                  custom={direction.current}
+                  initial={{ opacity: 0, x: direction.current * 32 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -direction.current * 32 }}
+                  transition={{ duration: 0.4, ease }}
+                  className="flex h-full w-full items-center justify-center"
+                >
+                  {current.type === "video" ? (
+                    <video
+                      src={current.src}
+                      controls
+                      playsInline
+                      autoPlay
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  ) : (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={current.src}
+                      alt={current.alt}
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  )}
+                </motion.div>
+              </AnimatePresence>
             </div>
           </motion.div>
         )}
