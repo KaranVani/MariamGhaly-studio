@@ -88,6 +88,24 @@ export default async function ProjectPage({
               </p>
             </Reveal>
           ))}
+          {project.credits && (
+            <Reveal delay={0.25}>
+              <dl className="mt-8 space-y-3 border-t border-line/60 pt-8">
+                {project.credits.map((c) =>
+                  c.names ? (
+                    <div key={c.role} className="flex flex-col gap-1 text-sm sm:flex-row sm:gap-4">
+                      <dt className="label shrink-0 text-stone">{c.role}</dt>
+                      <dd className="text-ink-soft">{c.names}</dd>
+                    </div>
+                  ) : (
+                    <div key={c.role} className="pt-2 pb-1 first:pt-0">
+                      <dt className="label text-ink">{c.role}</dt>
+                    </div>
+                  )
+                )}
+              </dl>
+            </Reveal>
+          )}
         </div>
       </section>
 

@@ -1,8 +1,6 @@
-export type GalleryItem = {
-  type: "image" | "video";
-  src: string;
-  alt: string;
-};
+export type GalleryItem =
+  | { type: "image" | "video"; src: string; alt: string }
+  | { type: "separator"; label: string };
 
 export type IncludedProject = {
   index: string;
@@ -28,6 +26,7 @@ export type Project = {
   coverVideo?: string;
   coverVertical?: boolean;
   coverAudio?: boolean;
+  credits?: { role: string; names: string }[];
   includedProjects?: IncludedProject[];
   gallery: GalleryItem[];
 };
@@ -58,6 +57,13 @@ export const projects: Project[] = [
       "The exhibition was designed as a journey through memory, image, performance, and legacy. Through immersive rooms, archival moments, projected media, timeline storytelling, and carefully staged objects, the experience invited visitors to move through the emotional and visual world of one of Egypt's most iconic stars.",
     ],
     cover: media("50-years-of-yousra", "cover.jpg"),
+    credits: [
+      { role: "Curatorial Direction and Exhibition Design", names: "" },
+      { role: "Curator", names: "Dr. Sara Eltonsi" },
+      { role: "Curatorial Team", names: "Mariam Ghaly · Rania Fahmy · Reham Osama · Boulos Isaac · Mohamed Abdel-Azim" },
+      { role: "Exhibition Design", names: "Mariam Ghaly" },
+      { role: "Executing Architects", names: "Mariam Ghaly · Malak El Mokadem" },
+    ],
     gallery: gallery("50-years-of-yousra", "50 Years of Yousra", 9),
   },
   {
@@ -77,6 +83,13 @@ export const projects: Project[] = [
     ],
     cover: media("kia-ev-launch-reveal", "cover.jpg"),
     coverVideo: media("kia-ev-launch-reveal", "cover.mp4"),
+    credits: [
+      { role: "Creative Direction & Design", names: "Mariam Ghaly" },
+      { role: "Agency", names: "Mangos24" },
+      { role: "Construction", names: "Elitebygaber" },
+      { role: "Lighting", names: "Lumino" },
+      { role: "Design Team", names: "Ganna El Gammal" },
+    ],
     gallery: gallery("kia-ev-launch-reveal", "KIA EV Launch Reveal", 10),
   },
   {
@@ -96,6 +109,12 @@ export const projects: Project[] = [
     ],
     cover: media("oppo-phone-reveal", "cover.jpg"),
     coverVideo: media("oppo-phone-reveal", "cover.mp4"),
+    credits: [
+      { role: "Creative Direction & Design", names: "Mariam Ghaly" },
+      { role: "Agency", names: "Mangos24" },
+      { role: "Construction", names: "Elitebygaber" },
+      { role: "Design Team", names: "Ganna El Gammal" },
+    ],
     gallery: gallery("oppo-phone-reveal", "OPPO Phone Reveal", 9),
   },
   {
@@ -147,7 +166,9 @@ export const projects: Project[] = [
       },
     ],
     gallery: [
+      { type: "separator", label: "GEM AI Time Machine Hackathon" },
       ...gallery("gem-hackathon", "GEM AI Time Machine Hackathon", 13),
+      { type: "separator", label: "GEM Family Day Infographic Panels" },
       ...gallery("gem-family-day", "GEM Family Day Infographic Panels", 21),
       {
         type: "video",

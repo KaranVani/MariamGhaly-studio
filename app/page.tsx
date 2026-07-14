@@ -81,10 +81,12 @@ export default function Home() {
 
       {/* Stats */}
       <section className="border-y border-line/60 px-6 py-16 md:px-10 md:py-24">
-        <div className="grid grid-cols-2 gap-y-12 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-4 gap-y-12 md:grid-cols-4">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.08}>
-              <p className="display text-5xl md:text-7xl">{s.value}</p>
+              <p className="display break-words text-2xl leading-[1.1] sm:text-4xl md:text-7xl">
+                {s.value}
+              </p>
               <p className="label mt-3 text-stone">{s.label}</p>
             </Reveal>
           ))}
