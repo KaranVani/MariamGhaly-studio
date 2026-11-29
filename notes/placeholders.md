@@ -5,7 +5,6 @@ taken off the website; fill in what you know here and it can be added back.
 
 ## Homepage
 - **Showreel:** the hero image slideshow was meant to become a one-minute showreel film.
-- **Ski Egypt: Winter Wonders logo:** the coming-soon tile shows the name in text until the logo arrives.
 
 ## Inquiry page (/contact)
 - **Reply time:** "I read every brief myself and answer within ___." (now reads "I read every brief myself and reply personally.")
