@@ -1,0 +1,11 @@
+/* YouTube Creator Collective World Cup watch party project page — styles scoped to .pg-you-tube */
+.pg-you-tube{margin:0;background:#ffffff}
+.pg-you-tube a{color:#0f0f0f}
+.pg-you-tube a:hover{color:#d60000}
+.pg-you-tube img{display:block}
+@keyframes yt-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.pg-you-tube .yt-play{animation:yt-pulse 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.pg-you-tube .yt-play{animation:none}
+}
+
+html:has(.pg-you-tube),html:has(.pg-you-tube) body{background:#ffffff}

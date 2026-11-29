@@ -1,22 +1,9 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
-import Navigation from "@/components/Navigation";
 import Cursor from "@/components/Cursor";
 import Preloader from "@/components/Preloader";
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
+import { fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mariamghaly.com"),
@@ -40,11 +27,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
+    <html lang="en" className={fontVariables}>
       <body>
         <Preloader />
         <Cursor />
-        <Navigation />
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>

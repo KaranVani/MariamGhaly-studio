@@ -1,0 +1,8 @@
+/* Environmentally Active Facade project page — styles scoped to .pg-facade */
+.pg-facade{margin:0;background:#12100d}
+.pg-facade a{color:#f3ead9}
+.pg-facade a:hover{color:#f2a93b}
+.pg-facade img{display:block}
+.pg-facade .sun{transition:opacity .5s ease}
+
+html:has(.pg-facade),html:has(.pg-facade) body{background:#12100d}

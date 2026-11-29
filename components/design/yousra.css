@@ -1,0 +1,7 @@
+/* 50 Years of Yousra project page — styles scoped to .pg-yousra */
+.pg-yousra{margin:0;background:#140d16}
+.pg-yousra a{color:#f3ede6}
+.pg-yousra a:hover{color:#ff7aa8}
+.pg-yousra img{display:block}
+
+html:has(.pg-yousra),html:has(.pg-yousra) body{background:#140d16}

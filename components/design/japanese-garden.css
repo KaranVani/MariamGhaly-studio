@@ -1,0 +1,17 @@
+/* Japanese garden landscape design project page — styles scoped to .pg-japanese-garden */
+.pg-japanese-garden{margin:0;background:#f3f1e8}
+.pg-japanese-garden a{color:#1e2a22}
+.pg-japanese-garden a:hover{color:#3c6a43}
+.pg-japanese-garden img{display:block}
+.pg-japanese-garden .mb{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:10px}
+.pg-japanese-garden .mb figure{position:relative;margin:0;overflow:hidden}
+.pg-japanese-garden .mb img{width:100%;height:100%;object-fit:cover}
+.pg-japanese-garden .mb figcaption{position:absolute;left:8px;bottom:8px;padding:5px 10px;background:rgba(251,250,244,.94);color:#1e2a22;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.pg-japanese-garden .mb .big{grid-column:span 2;grid-row:span 2}
+.pg-japanese-garden .mb .tall{grid-row:span 2}
+.pg-japanese-garden .mb .wide{grid-column:span 2}
+.pg-japanese-garden .zone{transition:left .35s ease,top .35s ease,width .35s ease,height .35s ease}
+@media (prefers-reduced-motion: reduce){.pg-japanese-garden .zone{transition:none}
+}
+
+html:has(.pg-japanese-garden),html:has(.pg-japanese-garden) body{background:#f3f1e8}

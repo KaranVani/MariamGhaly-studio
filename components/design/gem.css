@@ -1,0 +1,8 @@
+/* Grand Egyptian Museum design commissions — styles scoped to .pg-gem */
+.pg-gem{margin:0;background:#efe7d8}
+.pg-gem a{color:#1d1a14}
+.pg-gem a:hover{color:#a83f1c}
+.pg-gem img{display:block}
+
+
+html:has(.pg-gem),html:has(.pg-gem) body{background:#efe7d8}

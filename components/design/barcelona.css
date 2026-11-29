@@ -1,0 +1,14 @@
+/* Barcelona Experiential Art Museum project page — styles scoped to .pg-barcelona */
+.pg-barcelona{margin:0;background:#f1eee8}
+.pg-barcelona a{color:#2a2622}
+.pg-barcelona a:hover{color:#b4573a}
+.pg-barcelona img{display:block}
+@keyframes ray{0%,100%{opacity:.2}50%{opacity:.6}}
+.pg-barcelona .ray{animation:ray 6s ease-in-out infinite}
+.pg-barcelona .ray2{animation-delay:2s}
+.pg-barcelona .ray3{animation-delay:4s}
+.pg-barcelona .zb{border:0;background:none;padding:0;margin:0;cursor:zoom-in;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:10px}
+@media (prefers-reduced-motion: reduce){.pg-barcelona .ray{animation:none;opacity:.4}
+}
+
+html:has(.pg-barcelona),html:has(.pg-barcelona) body{background:#f1eee8}

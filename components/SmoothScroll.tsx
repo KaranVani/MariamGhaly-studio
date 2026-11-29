@@ -23,6 +23,7 @@ export default function SmoothScroll({
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
       touchMultiplier: 1.5,
+      anchors: true,
     });
     lenisRef.current = lenis;
 
@@ -41,6 +42,15 @@ export default function SmoothScroll({
   }, []);
 
   useEffect(() => {
+    // Links like /#work land on that section; everything else starts at the top.
+    const target = window.location.hash
+      ? document.getElementById(decodeURIComponent(window.location.hash.slice(1)))
+      : null;
+    if (target) {
+      lenisRef.current?.scrollTo(target, { immediate: true });
+      target.scrollIntoView();
+      return;
+    }
     lenisRef.current?.scrollTo(0, { immediate: true });
     window.scrollTo(0, 0);
   }, [pathname]);

@@ -1,0 +1,8 @@
+/* Ritz-Carlton wedding project page — styles scoped to .pg-wedding */
+.pg-wedding{margin:0;background:#f1f3ea}
+.pg-wedding a{color:#22301f}
+.pg-wedding a:hover{color:#8a4a5e}
+.pg-wedding img{display:block}
+
+
+html:has(.pg-wedding),html:has(.pg-wedding) body{background:#f1f3ea}
