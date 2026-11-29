@@ -157,7 +157,7 @@ Human-centred journey</span>
 <div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "760px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Interactive</p>
 <h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 5vw, 4rem)", lineHeight: "1" }}>Walk the museum yourself</h2>
-<p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>A 3D walkthrough in the browser. Drag to look around, tap the floor to move, and follow the glowing route from the entrance to the theatre.</p>
+<p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>A 3D walkthrough in the browser. On a computer, move with W A S D or the arrow keys and look around with the mouse. On a phone, drag on the left to walk and on the right to look. The buttons along the bottom jump to each zone.</p>
 </div>
 <iframe src="/yousra-museum/index.html" title="50 Years of Yousra: 3D walkthrough of the museum" loading="lazy" allow="fullscreen; autoplay" allowFullScreen style={{ display: "block", width: "100%", aspectRatio: "16 / 8", border: "0", background: "#000" }} />
 </section>
