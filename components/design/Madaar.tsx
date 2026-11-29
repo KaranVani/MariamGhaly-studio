@@ -23,7 +23,7 @@ export default function MadaarPage() {
 
 <section id="top" style={{ padding: "clamp(48px, 8vw, 104px) clamp(20px, 4vw, 56px) 48px", display: "flex", flexDirection: "column", gap: "28px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b3a78f" }}>10 · Corporate Event · Spatial Design · 2025</p>
-<img data-logo="1" src="/media/74860a09d0a9a71d0bae71ca86033d2f.png" alt="Madaar Developments" style={{ alignSelf: "flex-start", height: "110px", width: "auto", maxWidth: "100%", filter: "brightness(0) invert(1)" }} />
+<img decoding="async" data-logo="1" src="/media/74860a09d0a9a71d0bae71ca86033d2f.png" alt="Madaar Developments" style={{ alignSelf: "flex-start", height: "110px", width: "auto", maxWidth: "100%", filter: "brightness(0) invert(1)" }} />
 <h1 style={{ margin: "0", fontFamily: "var(--font-syne), 'Arial Narrow', sans-serif", fontWeight: "700", letterSpacing: "-0.02em", fontSize: "clamp(2.8rem, 9vw, 8rem)", lineHeight: "0.98" }}>Madaar Signing <span style={{ color: "#e0a93f" }}>Ceremony</span></h1>
 <p data-kick="1" style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontStyle: "italic", fontWeight: "300", fontSize: "clamp(1.4rem, 2.6vw, 2.2rem)", lineHeight: "1.2" }}>One sheet, folded</p>
 <p style={{ margin: "0", maxWidth: "680px", fontSize: "1.25rem", lineHeight: "1.55" }}>A signing ceremony and gala dinner for Madaar Developments and Minor Hotels. Every object in the room, from the gate to the bar, is the same folded plane, creased differently and lit along its edges.</p>
@@ -55,7 +55,7 @@ export default function MadaarPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>The first page of the sketchbook is a set of instructions, not a drawing of an object.</p>
 </div>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "40px 64px", alignItems: "center" }}>
-<img src="/media/f873813c506c27e993bdb909feee18ad.jpg" alt="Sketch of a flat sheet with notes reading creases and cuts, then a folded form marked duplicate, with arrows to signage, photo op and bar" style={{ flex: "1 1 320px", minWidth: "0", maxWidth: "560px", aspectRatio: "3 / 2", objectFit: "contain", background: "#ffffff" }} />
+<img decoding="async" src="/media/f873813c506c27e993bdb909feee18ad.jpg" alt="Sketch of a flat sheet with notes reading creases and cuts, then a folded form marked duplicate, with arrows to signage, photo op and bar" style={{ flex: "1 1 320px", minWidth: "0", maxWidth: "560px", aspectRatio: "3 / 2", objectFit: "contain", background: "#ffffff" }} />
 <ol style={{ flex: "1 1 300px", minWidth: "0", margin: "0", padding: "0", listStyle: "none" }}>
 <li style={{ borderTop: "1px solid #3a332a", padding: "16px 0", display: "flex", gap: "18px" }}><span style={{ fontFamily: "var(--font-syne), 'Arial Narrow', sans-serif", fontWeight: "700", letterSpacing: "-0.02em", fontSize: "1.4rem", color: "#e0a93f", minWidth: "32px" }}>1</span><span><strong>Crease.</strong> A flat sheet takes a fold and stands up on its own.</span></li>
 <li style={{ borderTop: "1px solid #3a332a", padding: "16px 0", display: "flex", gap: "18px" }}><span style={{ fontFamily: "var(--font-syne), 'Arial Narrow', sans-serif", fontWeight: "700", letterSpacing: "-0.02em", fontSize: "1.4rem", color: "#e0a93f", minWidth: "32px" }}>2</span><span><strong>Cut.</strong> A slot or an opening turns the fold into something to walk through or stand behind.</span></li>
@@ -78,7 +78,7 @@ export default function MadaarPage() {
 <p aria-live="polite" style={{ margin: "0", maxWidth: "720px", fontSize: "1.25rem" }}>{v.note}</p>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px" }}>
 {(v.stages || []).map((sg: any, i_sg: number) => (<Fragment key={i_sg}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src={sg.src} alt={sg.alt} style={{ width: "100%", aspectRatio: "4 / 3", objectFit: sg.fit, background: sg.bg }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>{sg.cap}</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src={sg.src} alt={sg.alt} style={{ width: "100%", aspectRatio: "4 / 3", objectFit: sg.fit, background: sg.bg }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>{sg.cap}</figcaption></figure>
 </Fragment>))}
 </div>
 </section>
@@ -90,8 +90,8 @@ export default function MadaarPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>The folds are where the light lives. A thin warm line runs along every edge, so at night the structures draw themselves and the faces between them stay calm.</p>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: "16px" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/1c8154f69d9cab00e0be386f7e25de58.jpg" alt="Render of a faceted feature wall flanked by glowing angular shards on a reflective floor" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Feature wall, with light shards</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/088332b9fc2ed4044a2da574ea67fdb8.jpg" alt="The gate at night on site: a zigzag line of warm light reflected on the polished floor" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>The gate, on the night</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/1c8154f69d9cab00e0be386f7e25de58.jpg" alt="Render of a faceted feature wall flanked by glowing angular shards on a reflective floor" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Feature wall, with light shards</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/088332b9fc2ed4044a2da574ea67fdb8.jpg" alt="The gate at night on site: a zigzag line of warm light reflected on the polished floor" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>The gate, on the night</figcaption></figure>
 </div>
 </section>
 
@@ -102,8 +102,8 @@ export default function MadaarPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>Madaar&#39;s two projects each got their own folded niche: a screen of moving water for Azha, and the Kinz wordmark standing free in front of planting.</p>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "16px" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/76d201fa10af31b7a83184b61094ef18.jpg" alt="A tall folded niche with the Azha logo above a screen of rippling water, surrounded by planting" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Azha</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/d0eebbcaa5b8ca52a8218c053f1623e3.jpg" alt="The Kinz wordmark in Arabic calligraphy as a freestanding sculpture in front of palms and a folded wall" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Kinz</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/76d201fa10af31b7a83184b61094ef18.jpg" alt="A tall folded niche with the Azha logo above a screen of rippling water, surrounded by planting" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Azha</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/d0eebbcaa5b8ca52a8218c053f1623e3.jpg" alt="The Kinz wordmark in Arabic calligraphy as a freestanding sculpture in front of palms and a folded wall" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Kinz</figcaption></figure>
 </div>
 </section>
 

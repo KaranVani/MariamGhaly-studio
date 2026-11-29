@@ -64,6 +64,55 @@ html.lenis body {
   }
 }
 
+/* Custom cursor (components/Cursor.tsx). Only shown on mouse/trackpad devices. */
+.site-cursor {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .site-cursor {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 250;
+    pointer-events: none;
+    opacity: 0;
+    mix-blend-mode: difference;
+    will-change: transform;
+    transform: translate3d(-100px, -100px, 0);
+  }
+}
+.site-cursor__dot {
+  position: absolute;
+  left: -42px;
+  top: -42px;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.143);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.site-cursor__dot[data-state="hover"] {
+  transform: scale(0.52);
+}
+.site-cursor__dot[data-state="label"] {
+  transform: scale(1);
+}
+.site-cursor__label {
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.site-cursor__dot[data-state="label"] .site-cursor__label {
+  opacity: 1;
+}
+
 .display {
   font-family: var(--font-serif);
   font-weight: 300;

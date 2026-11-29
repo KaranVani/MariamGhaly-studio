@@ -54,8 +54,7 @@ export default function HomePage() {
 <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}><a href="#work" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", background: "#ece9e2", color: "#16150f" }}>See the work</a><Link href="/contact" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", border: "1px solid #ece9e2", color: "#ece9e2" }}>Start a project</Link></div>
 </div>
 <div className="hreel" role="img" aria-label="A changing reel of studio projects: a film premiere gate, a sliced car sculpture lit blue, a painted craft collage and a garden wedding at sunset" style={{ flex: "1.3 1 420px", position: "relative", minHeight: "420px", background: "#16150f" }}>
-<img src="/media/9501b9a96ecbfa48fbab47e8b3c488c0.jpg" alt="" /><img src="/media/2ed248a752b858e0ca530e16963e1a0a.jpg" alt="" /><img src="/media/027273dc5642e7adb3fb632d93328366.jpg" alt="" /><img src="/media/9106857d9dc7dd447c8673a1dea8c34c.jpg" alt="" />
-<p style={{ position: "absolute", left: "16px", bottom: "16px", margin: "0", padding: "6px 12px", background: "rgba(22, 21, 15, 0.82)", color: "#ece9e2", fontSize: "0.68rem", letterSpacing: "0.14em", textTransform: "uppercase" }}>[SHOWREEL: ONE-MINUTE FILM GOES HERE]</p>
+<img decoding="async" src="/media/9501b9a96ecbfa48fbab47e8b3c488c0.jpg" alt="" /><img decoding="async" src="/media/2ed248a752b858e0ca530e16963e1a0a.jpg" alt="" /><img decoding="async" src="/media/027273dc5642e7adb3fb632d93328366.jpg" alt="" /><img decoding="async" src="/media/9106857d9dc7dd447c8673a1dea8c34c.jpg" alt="" />
 </div>
 </section>
 
@@ -73,11 +72,18 @@ export default function HomePage() {
 <p aria-live="polite" style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>{v.shownText}</p>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "28px 20px" }}>
 {(v.shown || []).map((pj: any, i_pj: number) => (<Fragment key={i_pj}>
+{pj.soon ? (
+<div className="tile-soon" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+<div role="img" aria-label={`${pj.name}, coming soon`} style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: pj.soonFit === "full" ? "#101412" : "#0b0b0b", display: "flex", alignItems: "center", justifyContent: "center" }}>{pj.soonWord ? <span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.9rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center", padding: "24px" }}>{pj.name}</span> : <img decoding="async" src={pj.soonLogo} alt="" style={pj.soonFit === "cover" ? { width: "100%", height: "100%", objectFit: "cover" } : pj.soonFit === "full" ? { width: "100%", height: "100%", objectFit: "contain" } : { width: "82%", height: "70%", objectFit: "contain", filter: pj.soonFilter }} />}</div>
+<span style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#8a4b2f" }}>Coming soon</span>
+</div>
+) : (
 <Link className="tile" href={pj.href} style={{ display: "flex", flexDirection: "column", gap: "12px", textDecoration: "none" }}>
-<div style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: "#e2ded5" }}><img src={pj.src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: pj.imgDisplay }} /><span className="tov" aria-hidden="true" style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", background: "rgba(12, 11, 8, 0.66)" }}><img src={pj.logo} alt="" style={{ display: pj.logoDisplay, width: "78%", height: "62%", objectFit: "contain", filter: pj.logoFilter }} /><span style={{ display: pj.wordDisplay, fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.7rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center" }}>{pj.word}</span></span><span style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: pj.soonDisplay, alignItems: "center", justifyContent: "center", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>Page in progress</span></div>
+<div style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: "#e2ded5" }}><img decoding="async" src={pj.src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: pj.imgDisplay }} /><span className="tov" aria-hidden="true" style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", background: "rgba(12, 11, 8, 0.66)" }}><img decoding="async" src={pj.logo} alt="" style={{ display: pj.logoDisplay, width: "78%", height: "62%", objectFit: "contain", filter: pj.logoFilter }} /><span style={{ display: pj.wordDisplay, fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.7rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center" }}>{pj.word}</span></span><span style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: pj.soonDisplay, alignItems: "center", justifyContent: "center", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>Page in progress</span></div>
 <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", alignItems: "baseline" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "1.5rem", lineHeight: "1.15" }}>{pj.name}</span><span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", color: "#5c574c" }}>{pj.year}</span></div>
 <span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#8a4b2f" }}>{pj.type}</span>
 </Link>
+)}
 </Fragment>))}
 </div>
 </section>
@@ -125,7 +131,7 @@ export default function HomePage() {
 </div>
 <ul className="clgrid">
 {CLIENT_LOGOS.map((l) => (
-<li key={l.name}><img className={l.ink ? "clg clg-ink" : "clg"} src={`/media/logos/${l.file}.png`} alt={l.name} style={{ height: `${logoHeight(l)}px` }} /></li>
+<li key={l.name}><img decoding="async" className={l.ink ? "clg clg-ink" : "clg"} src={`/media/logos/${l.file}.png`} alt={l.name} style={{ height: `${logoHeight(l)}px` }} /></li>
 ))}
 </ul>
 </section>
