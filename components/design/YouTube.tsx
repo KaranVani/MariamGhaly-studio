@@ -69,7 +69,7 @@ export default function YouTubePage() {
 <div style={{ flex: "1 1 280px", maxWidth: "420px", display: "flex", flexDirection: "column", gap: "24px" }}>
 <div role="group" aria-label="Choose a stop" style={{ display: "flex", flexDirection: "column" }}>
 {(v.stops || []).map((sp: any, i_sp: number) => (<Fragment key={i_sp}>
-<button type="button" onClick={sp.pick} aria-pressed={sp.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "56px", padding: "10px 14px", border: "0", borderTop: "1px solid #dedede", background: sp.bg, color: sp.fg, font: "600 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-archivo), sans-serif", fontStretch: "75%", fontWeight: "800", minWidth: "28px" }}>{sp.num}</span><span>{sp.name}</span></button>
+<button className="btn-anim" type="button" onClick={sp.pick} aria-pressed={sp.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "56px", padding: "10px 14px", border: "0", borderTop: "1px solid #dedede", background: sp.bg, color: sp.fg, font: "600 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-archivo), sans-serif", fontStretch: "75%", fontWeight: "800", minWidth: "28px" }}>{sp.num}</span><span>{sp.name}</span></button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "1.125rem" }}>{v.stopNote}</p>

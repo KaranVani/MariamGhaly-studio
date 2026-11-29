@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
 import Link from "next/link";
 import { useDesignLogic } from "@/lib/design-logic";
 import Logic from "./home.logic";
@@ -33,6 +33,8 @@ const logoHeight = (l: { aspect: number; scale?: number }) =>
   Math.round(Math.min(72, (66 / Math.sqrt(l.aspect)) * (l.scale ?? 1)));
 export default function HomePage() {
   const v = useDesignLogic(Logic);
+  // The 3D walkthrough only loads once a visitor asks for it.
+  const [museumOpen, setMuseumOpen] = useState(false);
   return (
     <div className="pg-home" id="top" style={{ background: "#ece9e2", color: "#16150f", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
@@ -51,7 +53,7 @@ export default function HomePage() {
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9b3a6" }}>Spatial design studio · Cairo</p>
 <h1 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "clamp(2.6rem, 6.2vw, 5.6rem)", lineHeight: "0.98" }}>Spaces that make you move, look around and ask <em style={{ fontStyle: "italic", color: "#e3b08f" }}>how?</em></h1>
 <p style={{ margin: "0", maxWidth: "520px", fontSize: "1.125rem", color: "#d9d4c8" }}>Launches, premieres, museums, weddings and gardens. Drawn by hand, resolved in 3D, delivered on site.</p>
-<div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}><a href="#work" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", background: "#ece9e2", color: "#16150f" }}>See the work</a><Link href="/contact" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", border: "1px solid #ece9e2", color: "#ece9e2" }}>Start a project</Link></div>
+<div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}><a className="btn-anim" href="#work" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", background: "#ece9e2", color: "#16150f" }}>See the work</a><Link className="btn-anim" href="/contact" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", border: "1px solid #ece9e2", color: "#ece9e2" }}>Start a project</Link></div>
 </div>
 <div className="hreel" role="img" aria-label="A changing reel of studio projects: a film premiere gate, a sliced car sculpture lit blue, a painted craft collage and a garden wedding at sunset" style={{ flex: "1.3 1 420px", position: "relative", minHeight: "420px", background: "#16150f" }}>
 <img decoding="async" src="/media/9501b9a96ecbfa48fbab47e8b3c488c0.jpg" alt="" /><img decoding="async" src="/media/2ed248a752b858e0ca530e16963e1a0a.jpg" alt="" /><img decoding="async" src="/media/027273dc5642e7adb3fb632d93328366.jpg" alt="" /><img decoding="async" src="/media/9106857d9dc7dd447c8673a1dea8c34c.jpg" alt="" />
@@ -66,7 +68,7 @@ export default function HomePage() {
 </div>
 <div role="group" aria-label="Filter projects by type" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.types || []).map((ty: any, i_ty: number) => (<Fragment key={i_ty}>
-<button type="button" onClick={ty.pick} aria-pressed={ty.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: ty.bg, color: ty.fg }}>{ty.label} <span style={{ opacity: "0.6", marginLeft: "6px" }}>{ty.count}</span></button>
+<button className="btn-anim" type="button" onClick={ty.pick} aria-pressed={ty.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: ty.bg, color: ty.fg }}>{ty.label} <span style={{ opacity: "0.6", marginLeft: "6px" }}>{ty.count}</span></button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>{v.shownText}</p>
@@ -117,7 +119,7 @@ export default function HomePage() {
 </div>
 <div role="group" aria-label="Choose a domain" style={{ display: "flex", flexWrap: "wrap", gap: "8px", paddingTop: "8px" }}>
 {(v.vdChips || []).map((vc: any, i_vc: number) => (<Fragment key={i_vc}>
-<button type="button" onClick={vc.pick} aria-pressed={vc.pressed} style={{ minHeight: "44px", padding: "0 16px", borderRadius: "999px", border: "1px solid #16150f", background: vc.bg, color: vc.fg, font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{vc.name}</button>
+<button className="btn-anim" type="button" onClick={vc.pick} aria-pressed={vc.pressed} style={{ minHeight: "44px", padding: "0 16px", borderRadius: "999px", border: "1px solid #16150f", background: vc.bg, color: vc.fg, font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{vc.name}</button>
 </Fragment>))}
 </div>
 </div>
@@ -136,12 +138,33 @@ export default function HomePage() {
 </ul>
 </section>
 
+<section aria-labelledby="walkthrough-title" style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", background: "#1c1220", color: "#f3ede6", display: "flex", flexDirection: "column", gap: "32px" }}>
+<div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "20px 48px" }}>
+<div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "720px" }}>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Step inside a project</p>
+<h2 id="walkthrough-title" style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "clamp(2rem, 4.6vw, 3.8rem)", lineHeight: "1.04" }}>Walk through <em style={{ fontStyle: "italic", color: "#ff7aa5" }}>50 Years of Yousra</em></h2>
+<p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>The pop-up museum, rebuilt in 3D from the drawings. Walk the route, stand in the 360° theatre and jump between the zones.</p>
+</div>
+<Link className="btn-anim" href="/work/50-years-of-yousra" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", border: "1px solid #f3ede6", color: "#f3ede6", textDecoration: "none", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase" }}>See the project</Link>
+</div>
+<div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", maxHeight: "82vh", background: "#000", overflow: "hidden" }}>
+{museumOpen ? (
+<iframe src="/yousra-museum/index.html" title="50 Years of Yousra: 3D walkthrough of the museum" allow="fullscreen; autoplay" allowFullScreen style={{ position: "absolute", inset: "0", width: "100%", height: "100%", border: "0" }} />
+) : (
+<button type="button" className="museum-launch" onClick={() => setMuseumOpen(true)} aria-label="Load the 3D walkthrough of 50 Years of Yousra">
+<img decoding="async" src="/media/yousra-walkthrough-preview.jpg" alt="" />
+<span className="museum-launch__cta">Step inside the museum</span>
+</button>
+)}
+</div>
+</section>
+
 <section style={{ padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)", background: "#16150f", color: "#ece9e2" }}><blockquote style={{ margin: "0", maxWidth: "1000px" }}><p style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(1.8rem, 4.2vw, 3.4rem)", lineHeight: "1.12" }}>&ldquo;Any utopian world needs a little bit of chaos. Change is creativity; it is going beyond something you&#39;ve always known.&rdquo;</p><footer style={{ marginTop: "22px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9b3a6" }}>Mariam Ghaly · from the BEAM thesis, 2024</footer></blockquote></section>
 
 <section style={{ padding: "clamp(64px, 10vw, 140px) clamp(20px, 4vw, 56px)", background: "#16150f", color: "#ece9e2", display: "flex", flexDirection: "column", gap: "28px", alignItems: "flex-start" }}>
 <h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "clamp(2.4rem, 6vw, 5rem)", lineHeight: "1" }}>Have a date, a space or just an idea?</h2>
 <p style={{ margin: "0", fontSize: "1.125rem", maxWidth: "520px", color: "#d9d4c8" }}>Tell me what you are planning. Five short questions, and you get a brief you can send.</p>
-<Link href="/contact" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", background: "#ece9e2", color: "#16150f" }}>Start a project</Link>
+<Link className="btn-anim" href="/contact" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", background: "#ece9e2", color: "#16150f" }}>Start a project</Link>
 </section>
 
 <footer style={{ padding: "32px clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9c4b8", display: "flex", flexWrap: "wrap", gap: "12px 32px", justifyContent: "space-between", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>

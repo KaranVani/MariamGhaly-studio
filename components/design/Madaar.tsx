@@ -72,7 +72,7 @@ export default function MadaarPage() {
 </div>
 <div role="group" aria-label="Choose an object" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.tabs || []).map((tb: any, i_tb: number) => (<Fragment key={i_tb}>
-<button type="button" onClick={tb.pick} aria-pressed={tb.pressed} style={{ minHeight: "48px", padding: "0 22px", border: "1px solid #e0a93f", background: tb.bg, color: tb.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", clipPath: "polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)" }}>{tb.label}</button>
+<button className="btn-anim" type="button" onClick={tb.pick} aria-pressed={tb.pressed} style={{ minHeight: "48px", padding: "0 22px", border: "1px solid #e0a93f", background: tb.bg, color: tb.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", clipPath: "polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)" }}>{tb.label}</button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", maxWidth: "720px", fontSize: "1.25rem" }}>{v.note}</p>
