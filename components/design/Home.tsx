@@ -37,7 +37,7 @@ export default function HomePage() {
     <div className="pg-home" id="top" style={{ background: "#ece9e2", color: "#16150f", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "24px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav aria-label="Main" style={{ display: "flex", gap: "28px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/gallery" style={{ textDecoration: "none", padding: "12px 0" }}>Gallery</Link>

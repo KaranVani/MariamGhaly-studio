@@ -64,6 +64,48 @@ html.lenis body {
   }
 }
 
+/* Fixed home button with the M mark (components/HomeMark.tsx). Each page header
+   keeps an empty .home-mark-space where the mark sits at the top of the page. */
+.home-mark {
+  position: fixed;
+  z-index: 240;
+  top: 16px;
+  left: clamp(20px, 4vw, 56px);
+  display: block;
+  padding: 6px;
+  margin: -6px;
+  mix-blend-mode: difference;
+  line-height: 0;
+}
+.home-mark img {
+  display: block;
+  width: auto;
+  height: 52px;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.home-mark:hover img {
+  transform: scale(1.06);
+}
+.home-mark:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.home-mark-space {
+  display: block;
+  flex: none;
+  width: 68px;
+  height: 52px;
+}
+@media (max-width: 600px) {
+  .home-mark img {
+    height: 42px;
+  }
+  .home-mark-space {
+    width: 55px;
+    height: 42px;
+  }
+}
+
 /* Custom cursor (components/Cursor.tsx). Only shown on mouse/trackpad devices. */
 .site-cursor {
   display: none;
