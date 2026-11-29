@@ -155,15 +155,11 @@ Human-centred journey</span>
 
 <section style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", background: "#1c1220", display: "flex", flexDirection: "column", gap: "32px" }}>
 <div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "760px" }}>
-<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Coming next · Interactive</p>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Interactive</p>
 <h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 5vw, 4rem)", lineHeight: "1" }}>Walk the museum yourself</h2>
 <p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>A 3D walkthrough in the browser. Drag to look around, tap the floor to move, and follow the glowing route from the entrance to the theatre.</p>
 </div>
-<div style={{ width: "100%", aspectRatio: "16 / 8", border: "1px dashed #5c4762", boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "16px", padding: "24px", textAlign: "center" }}>
-<svg aria-hidden="true" width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#f3ede6" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><path d="M10 8.500l5.5 3.500L10 15.500z" /></svg>
-<p style={{ margin: "0", fontSize: "0.8rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b9aebb" }}>[3D WALKTHROUGH VIEWER]</p>
-<p style={{ margin: "0", maxWidth: "460px", fontSize: "0.875rem", color: "#b9aebb" }}>Needs the Rhino or Blender model exported as a web-ready file. A recorded fly-through can stand in until then.</p>
-</div>
+<iframe src="/yousra-museum/index.html" title="50 Years of Yousra: 3D walkthrough of the museum" loading="lazy" allow="fullscreen; autoplay" allowFullScreen style={{ display: "block", width: "100%", aspectRatio: "16 / 8", border: "0", background: "#000" }} />
 </section>
 
 <section style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", display: "flex", flexDirection: "column", gap: "40px" }}>
