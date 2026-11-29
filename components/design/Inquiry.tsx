@@ -90,11 +90,11 @@ export default function InquiryPage() {
 <li style={{ borderTop: "1px solid #3a382f", paddingTop: "18px", display: "flex", flexDirection: "column", gap: "8px" }}><span style={{ fontSize: "0.72rem", letterSpacing: "0.18em", color: "#b9b3a6" }}>02</span><strong style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.5rem" }}>A call</strong><span style={{ color: "#d9d4c8" }}>Thirty minutes to understand the occasion, the audience and the space.</span></li>
 <li style={{ borderTop: "1px solid #3a382f", paddingTop: "18px", display: "flex", flexDirection: "column", gap: "8px" }}><span style={{ fontSize: "0.72rem", letterSpacing: "0.18em", color: "#b9b3a6" }}>03</span><strong style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.5rem" }}>A proposal</strong><span style={{ color: "#d9d4c8" }}>Scope, timeline and fee, with first directions sketched by hand.</span></li>
 </ol>
-<p style={{ margin: "0", color: "#d9d4c8" }}>Prefer to write directly? <a href="mailto:mariammghaly@gmail.com" style={{ color: "#ece9e2" }}>mariammghaly@gmail.com</a> · Instagram @mariamghalys</p>
+<p style={{ margin: "0", color: "#d9d4c8" }}>Prefer to write directly? <a href="mailto:mariammghaly@gmail.com" style={{ color: "#ece9e2" }}>mariammghaly@gmail.com</a> · Instagram <a href="https://www.instagram.com/mariamghalys/" target="_blank" rel="noopener noreferrer" style={{ color: "#ece9e2" }}>@mariamghalys</a></p>
 </section>
 
 <footer style={{ padding: "32px clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9c4b8", display: "flex", flexWrap: "wrap", gap: "12px 32px", justifyContent: "space-between", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>
-<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><span>@mariamghalys</span>
+<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><a href="https://www.instagram.com/mariamghalys/" target="_blank" rel="noopener noreferrer" style={{ padding: "8px 0" }}>@mariamghalys</a>
 </footer>
 </div>
   );

@@ -71,14 +71,14 @@ export default function HomePage() {
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>{v.shownText}</p>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "28px 20px" }}>
-{(v.shown || []).map((pj: any, i_pj: number) => (<Fragment key={i_pj}>
+{(v.shown || []).map((pj: any) => (<Fragment key={pj.name}>
 {pj.soon ? (
-<div className="tile-soon" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-<div role="img" aria-label={`${pj.name}, coming soon`} style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: pj.soonFit === "full" ? "#101412" : "#0b0b0b", display: "flex", alignItems: "center", justifyContent: "center" }}>{pj.soonWord ? <span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.9rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center", padding: "24px" }}>{pj.name}</span> : <img decoding="async" src={pj.soonLogo} alt="" style={pj.soonFit === "cover" ? { width: "100%", height: "100%", objectFit: "cover" } : pj.soonFit === "full" ? { width: "100%", height: "100%", objectFit: "contain" } : { width: "82%", height: "70%", objectFit: "contain", filter: pj.soonFilter }} />}</div>
+<div className="tile-soon" style={{ display: pj.hide ? "none" : "flex", flexDirection: "column", gap: "12px" }}>
+<div role="img" aria-label={`${pj.name}, coming soon`} style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: pj.soonBg, display: "flex", alignItems: "center", justifyContent: "center" }}>{pj.soonWord ? <span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.9rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center", padding: "24px" }}>{pj.name}</span> : <img decoding="async" src={pj.soonLogo} alt="" style={pj.soonFit === "cover" ? { width: "100%", height: "100%", objectFit: "cover" } : pj.soonFit === "full" ? { width: "100%", height: "100%", objectFit: "contain" } : { width: "82%", height: "70%", objectFit: "contain", filter: pj.soonFilter }} />}</div>
 <span style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#8a4b2f" }}>Coming soon</span>
 </div>
 ) : (
-<Link className="tile" href={pj.href} style={{ display: "flex", flexDirection: "column", gap: "12px", textDecoration: "none" }}>
+<Link className="tile" href={pj.href} style={{ display: pj.hide ? "none" : "flex", flexDirection: "column", gap: "12px", textDecoration: "none" }}>
 <div style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: "#e2ded5" }}><img decoding="async" src={pj.src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: pj.imgDisplay }} /><span className="tov" aria-hidden="true" style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", background: "rgba(12, 11, 8, 0.66)" }}><img decoding="async" src={pj.logo} alt="" style={{ display: pj.logoDisplay, width: "78%", height: "62%", objectFit: "contain", filter: pj.logoFilter }} /><span style={{ display: pj.wordDisplay, fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.7rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center" }}>{pj.word}</span></span><span style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: pj.soonDisplay, alignItems: "center", justifyContent: "center", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>Page in progress</span></div>
 <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", alignItems: "baseline" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "1.5rem", lineHeight: "1.15" }}>{pj.name}</span><span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", color: "#5c574c" }}>{pj.year}</span></div>
 <span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#8a4b2f" }}>{pj.type}</span>
@@ -145,7 +145,7 @@ export default function HomePage() {
 </section>
 
 <footer style={{ padding: "32px clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9c4b8", display: "flex", flexWrap: "wrap", gap: "12px 32px", justifyContent: "space-between", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>
-<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><span>@mariamghalys</span>
+<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><a href="https://www.instagram.com/mariamghalys/" target="_blank" rel="noopener noreferrer" style={{ padding: "8px 0" }}>@mariamghalys</a>
 </footer>
 </div>
   );

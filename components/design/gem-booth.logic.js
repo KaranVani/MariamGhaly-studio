@@ -25,10 +25,10 @@ self.setState({ photo: url, cam: false, count: 0, printed: false, camMsg: 'Got i
 };
 var snap = function () { self.setState({ count: 3 }); setTimeout(function () { self.setState({ count: 2 }); }, 800); setTimeout(function () { self.setState({ count: 1 }); }, 1600); setTimeout(capture, 2400); };
 var data = [
-{ label: 'Wings of Ra', src: '/media/619722a46e2fe08201dc8fbfd3909aac.png', alt: 'Frame with a winged sun disc, side wings and lotus', note: 'A winged sun disc spreads over your head, with lotus at your feet.' },
-{ label: 'The sky', src: '/media/da1302e68bd4a6ddbaca488578959374.png', alt: 'Frame formed by a star-covered figure arching overhead', note: 'The sky goddess arches over you, her body covered in stars.' },
-{ label: 'Little explorers', src: '/media/e0d06c1aa6c64ae4cacd7c59b3f68f62.png', alt: 'Frame with two child explorers on columns', note: 'Two young explorers hold up the frame, with the pyramids below.' },
-{ label: 'Solar boat', src: '/media/cd7fa8cb134a518ceecd69024f7daafd.png', alt: 'Frame with a woven band above and a boat below', note: 'A boat waits at the bottom of the frame to carry you down the Nile.' }
+{ label: 'Wings of Ra', src: '/media/booth/ra.png', alt: 'Frame with a winged sun disc, side wings and lotus', note: 'A winged sun disc spreads over your head, with lotus at your feet.' },
+{ label: 'The sky', src: '/media/booth/nut.png', alt: 'Frame formed by a star-covered figure arching overhead', note: 'The sky goddess arches over you, her body covered in stars.' },
+{ label: 'Little explorers', src: '/media/booth/explorers.png', alt: 'Frame with two child explorers on columns', note: 'Two young explorers hold up the frame, with the pyramids below.' },
+{ label: 'Solar boat', src: '/media/booth/boat.png', alt: 'Frame with a woven band above and a boat below', note: 'A boat waits at the bottom of the frame to carry you down the Nile.' }
 ];
 var c = data[cur];
 var catOn = !!s.catOn; var catN = s.catN || 0;
