@@ -66,7 +66,7 @@ export default function HomePage() {
 <h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "clamp(2rem, 4.6vw, 3.8rem)", lineHeight: "1.04" }}>What are you planning?</h2>
 <p style={{ margin: "0", fontSize: "1.125rem", maxWidth: "640px" }}>Pick the kind of project and see the ones closest to yours.</p>
 </div>
-<div role="group" aria-label="Filter projects by type" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+<div role="group" data-autocycle="off" aria-label="Filter projects by type" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.types || []).map((ty: any, i_ty: number) => (<Fragment key={i_ty}>
 <button className="btn-anim" type="button" onClick={ty.pick} aria-pressed={ty.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: ty.bg, color: ty.fg }}>{ty.label} <span style={{ opacity: "0.6", marginLeft: "6px" }}>{ty.count}</span></button>
 </Fragment>))}
@@ -117,7 +117,7 @@ export default function HomePage() {
 <Link href={vl.href} style={{ display: "flex", justifyContent: "space-between", gap: "12px", padding: "12px 0", borderTop: "1px solid #c9c4b8", textDecoration: "none", fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem" }}><span>{vl.name}</span><span aria-hidden="true">&rarr;</span></Link>
 </Fragment>))}
 </div>
-<div role="group" aria-label="Choose a domain" style={{ display: "flex", flexWrap: "wrap", gap: "8px", paddingTop: "8px" }}>
+<div role="group" data-autocycle="off" aria-label="Choose a domain" style={{ display: "flex", flexWrap: "wrap", gap: "8px", paddingTop: "8px" }}>
 {(v.vdChips || []).map((vc: any, i_vc: number) => (<Fragment key={i_vc}>
 <button className="btn-anim" type="button" onClick={vc.pick} aria-pressed={vc.pressed} style={{ minHeight: "44px", padding: "0 16px", borderRadius: "999px", border: "1px solid #16150f", background: vc.bg, color: vc.fg, font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{vc.name}</button>
 </Fragment>))}
