@@ -1,17 +1,25 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { motion, useMotionValue, useSpring, AnimatePresence } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { motion, useMotionValue, AnimatePresence } from "framer-motion";
 
+/**
+ * Custom cursor for mouse and trackpad users.
+ *
+ * - It sits exactly on the pointer (no easing), so it never trails behind.
+ * - It is white with `mix-blend-mode: difference`, so it inverts whatever is
+ *   under it: white over black, black over white, and the opposite colour
+ *   over images and colour fields.
+ */
 export default function Cursor() {
   const [enabled, setEnabled] = useState(false);
+  const [visible, setVisible] = useState(false);
   const [hovering, setHovering] = useState(false);
   const [label, setLabel] = useState<string | null>(null);
+  const last = useRef<{ hovering: boolean; label: string | null }>({ hovering: false, label: null });
 
   const x = useMotionValue(-100);
   const y = useMotionValue(-100);
-  const sx = useSpring(x, { stiffness: 500, damping: 40, mass: 0.6 });
-  const sy = useSpring(y, { stiffness: 500, damping: 40, mass: 0.6 });
 
   useEffect(() => {
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -19,38 +27,51 @@ export default function Cursor() {
     setEnabled(true);
     document.body.classList.add("has-cursor");
 
-    const move = (e: MouseEvent) => {
+    const move = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") return;
       x.set(e.clientX);
       y.set(e.clientY);
-      const target = (e.target as HTMLElement)?.closest(
-        "a, button, [data-cursor]"
-      ) as HTMLElement | null;
-      setHovering(!!target);
-      setLabel(target?.getAttribute("data-cursor") ?? null);
+      setVisible(true);
+      // Only re-render when the hover state actually changes.
+      const target = (e.target as Element | null)?.closest?.("a, button, [role='button'], label, [data-cursor]");
+      const nextHover = !!target;
+      const nextLabel = target?.getAttribute("data-cursor") ?? null;
+      if (nextHover !== last.current.hovering || nextLabel !== last.current.label) {
+        last.current = { hovering: nextHover, label: nextLabel };
+        setHovering(nextHover);
+        setLabel(nextLabel);
+      }
+    };
+    // Hide when the pointer leaves the window or moves into an embedded frame
+    // (the 3D walkthrough shows its own cursor).
+    const out = (e: PointerEvent) => {
+      if (!e.relatedTarget || (e.relatedTarget as Element).tagName === "IFRAME") setVisible(false);
     };
 
-    window.addEventListener("mousemove", move);
+    window.addEventListener("pointermove", move, { passive: true });
+    document.addEventListener("pointerout", out);
     return () => {
-      window.removeEventListener("mousemove", move);
+      window.removeEventListener("pointermove", move);
+      document.removeEventListener("pointerout", out);
       document.body.classList.remove("has-cursor");
     };
   }, [x, y]);
 
   if (!enabled) return null;
 
+  const size = label ? 84 : hovering ? 44 : 12;
+
   return (
     <motion.div
       aria-hidden
-      className="pointer-events-none fixed left-0 top-0 z-[250] flex items-center justify-center rounded-full"
-      style={{ x: sx, y: sy, translateX: "-50%", translateY: "-50%" }}
+      className="pointer-events-none fixed left-0 top-0 z-[250] flex items-center justify-center"
+      style={{ x, y, translateX: "-50%", translateY: "-50%", mixBlendMode: "difference" }}
     >
       <motion.div
-        className="flex items-center justify-center rounded-full bg-ink text-bone"
-        animate={{
-          width: label ? 84 : hovering ? 44 : 9,
-          height: label ? 84 : hovering ? 44 : 9,
-        }}
-        transition={{ type: "spring", stiffness: 400, damping: 30 }}
+        className="flex items-center justify-center rounded-full bg-white text-black"
+        initial={false}
+        animate={{ width: size, height: size, opacity: visible ? 1 : 0 }}
+        transition={{ type: "spring", stiffness: 500, damping: 32 }}
       >
         <AnimatePresence>
           {label && (
