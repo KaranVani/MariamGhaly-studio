@@ -7,6 +7,30 @@ import Logic from "./home.logic";
 import "./home.css";
 
 /* eslint-disable @next/next/no-img-element */
+
+// Clients and collaborators. Files are trimmed to their edges, so sizing by
+// aspect ratio gives every mark about the same visual weight in the grid.
+// `ink`: white-on-dark marks that stay in ink on hover instead of showing colour.
+const CLIENT_LOGOS: { name: string; file: string; aspect: number; scale?: number; ink?: boolean }[] = [
+  { name: "Grand Egyptian Museum", file: "gem", aspect: 1.03 },
+  { name: "VOX Cinemas", file: "vox", aspect: 0.64 },
+  { name: "Marvel Studios", file: "marvel", aspect: 4.32 },
+  { name: "KIA", file: "kia", aspect: 4.23 },
+  { name: "OPPO", file: "oppo", aspect: 4.2 },
+  { name: "Instagram", file: "instagram", aspect: 1, scale: 0.75 },
+  { name: "YouTube", file: "youtube", aspect: 1.42, scale: 0.8 },
+  { name: "DHL", file: "dhl", aspect: 7.06 },
+  { name: "The Ritz-Carlton", file: "ritz", aspect: 0.66 },
+  { name: "Madaar Developments", file: "madaar", aspect: 1.79 },
+  { name: "Hassan Allam", file: "hassanallam", aspect: 2.82 },
+  { name: "Arkas Line", file: "arkas", aspect: 3.85 },
+  { name: "Mangos24", file: "mangos24", aspect: 2.75, ink: true },
+  { name: "Revolve 360", file: "revolve360", aspect: 3.97, ink: true },
+  { name: "Elite Productions by Gaber", file: "elite", aspect: 1.61, ink: true },
+];
+
+const logoHeight = (l: { aspect: number; scale?: number }) =>
+  Math.round(Math.min(72, (66 / Math.sqrt(l.aspect)) * (l.scale ?? 1)));
 export default function HomePage() {
   const v = useDesignLogic(Logic);
   return (
@@ -99,24 +123,11 @@ export default function HomePage() {
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>(04) · Clients and collaborators</p>
 <h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "clamp(2rem, 4.6vw, 3.8rem)", lineHeight: "1.04" }}>People inspire people</h2>
 </div>
-<ul style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "48px 72px" }}>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/3b7a2b50f101f3f5ff759fe7a4ef6968.png" alt="Grand Egyptian Museum" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/39c2cf7bcb0bef78464b20c6eb3adeec.png" alt="VOX Cinemas" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/1f41ed78a21cda09dffd342d85e9a089.png" alt="Marvel Studios" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/636f4e19e324f31812b9f601f86279de.png" alt="KIA" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/8a4c1ffb44050c996eb01f90b4b8d3f6.png" alt="OPPO" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/30c2dacb555e1c65c0a57f0e2a994040.png" alt="Instagram" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/9067d86f5d70f1f63018d6d01b8552d3.png" alt="YouTube" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/54345f7ee3a34989e23848b29f9c5433.png" alt="DHL" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/82ad47ca95ee018bb677b8bb2dc380f0.png" alt="The Ritz-Carlton" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/74860a09d0a9a71d0bae71ca86033d2f.png" alt="Madaar Developments" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/976c0232a7cb6ed1166eb807d1f5998d.png" alt="Hassan Allam" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><img className="clg" src="/media/0eaeae40e4cf6b0c8e6d232940f3f759.png" alt="Arkas Line" style={{ height: "72px", width: "auto" }} /></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "2rem", lineHeight: "72px", color: "#16150f" }}>Mangos24</span></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "2rem", lineHeight: "72px", color: "#16150f" }}>Revolve 360</span></li>
-<li style={{ display: "flex", alignItems: "center", height: "72px" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "2rem", lineHeight: "72px", color: "#16150f" }}>Elite by Gaber</span></li>
+<ul className="clgrid">
+{CLIENT_LOGOS.map((l) => (
+<li key={l.name}><img className={l.ink ? "clg clg-ink" : "clg"} src={`/media/logos/${l.file}.png`} alt={l.name} style={{ height: `${logoHeight(l)}px` }} /></li>
+))}
 </ul>
-<p style={{ margin: "0", fontSize: "0.8rem", color: "#5c574c" }}>[LOGOS REPLACE THESE NAMES ONCE THE FILES ARE IN]</p>
 </section>
 
 <section style={{ padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)", background: "#16150f", color: "#ece9e2" }}><blockquote style={{ margin: "0", maxWidth: "1000px" }}><p style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(1.8rem, 4.2vw, 3.4rem)", lineHeight: "1.12" }}>&ldquo;Any utopian world needs a little bit of chaos. Change is creativity; it is going beyond something you&#39;ve always known.&rdquo;</p><footer style={{ marginTop: "22px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9b3a6" }}>Mariam Ghaly · from the BEAM thesis, 2024</footer></blockquote></section>

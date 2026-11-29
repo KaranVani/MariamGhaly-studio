@@ -43,9 +43,9 @@ export default function OppoPage() {
 <p style={{ margin: "0", fontSize: "1.25rem", lineHeight: "1.6" }}>The launch theme was the aurora: light that moves, shifts colour and never repeats. I turned that into architecture. The phone's features became rooms, and the rooms became a route.</p>
 <p style={{ margin: "0", fontSize: "1.125rem", lineHeight: "1.65", color: "#dcdfea" }}>Guests arrive under a wave of light, collect a Reno15, and carry it through a series of worlds designed to be photographed, before the route delivers them to the stage for the reveal.</p>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", paddingTop: "8px" }}>
-<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px dashed #454c70", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9aec0" }}>[OPPO logo]</span>
-<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px dashed #454c70", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9aec0" }}>[Mangos24 logo]</span>
-<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px dashed #454c70", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9aec0" }}>[Elitebygaber logo]</span>
+<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px solid #454c70" }}><img src="/media/logos/oppo.png" alt="OPPO" style={{ height: "21px", width: "auto", maxWidth: "120px", objectFit: "contain", filter: "brightness(0) invert(1)" }} /></span>
+<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px solid #454c70" }}><img src="/media/logos/mangos24.png" alt="Mangos24" style={{ height: "27px", width: "auto", maxWidth: "120px", objectFit: "contain", filter: "brightness(0) invert(1)" }} /></span>
+<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px solid #454c70" }}><img src="/media/logos/elite.png" alt="Elite Productions by Gaber" style={{ height: "35px", width: "auto", maxWidth: "120px", objectFit: "contain", filter: "brightness(0) invert(1)" }} /></span>
 </div>
 </div>
 </section>
