@@ -23,7 +23,7 @@ export default function DhlPage() {
 
 <section id="top" style={{ padding: "clamp(48px, 8vw, 104px) clamp(20px, 4vw, 56px) 48px", display: "flex", flexDirection: "column", gap: "28px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#66625a" }}>07 · Corporate event · Experience design · 2026</p>
-<img data-logo="1" src="/media/54345f7ee3a34989e23848b29f9c5433.png" alt="DHL" style={{ alignSelf: "flex-start", height: "48px", width: "auto", maxWidth: "100%" }} />
+<img decoding="async" data-logo="1" src="/media/54345f7ee3a34989e23848b29f9c5433.png" alt="DHL" style={{ alignSelf: "flex-start", height: "48px", width: "auto", maxWidth: "100%" }} />
 <h1 style={{ margin: "0", fontFamily: "var(--font-archivo), 'Arial Narrow', sans-serif", fontWeight: "800", fontStyle: "italic", letterSpacing: "-0.02em", fontSize: "clamp(2.6rem, 8vw, 7.4rem)", lineHeight: "0.98" }}>DHL CEO Facility <span style={{ background: "linear-gradient(transparent 58%, #ffcc00 58%, #ffcc00 92%, transparent 92%)" }}>Visit</span></h1>
 <p style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontStyle: "italic", fontWeight: "300", fontSize: "clamp(1.4rem, 2.6vw, 2.2rem)", lineHeight: "1.2" }}>A strategy you can walk through</p>
 <p style={{ margin: "0", maxWidth: "680px", fontSize: "1.25rem", lineHeight: "1.55" }}>A CEO visit to a working DHL facility in Egypt. A warehouse became a route: arrive, read the strategy on the walls, then step inside a drum and sit in the round to hear it.</p>
@@ -53,7 +53,7 @@ export default function DhlPage() {
 <h2 style={{ margin: "0", fontFamily: "var(--font-archivo), 'Arial Narrow', sans-serif", fontWeight: "800", fontStyle: "italic", letterSpacing: "-0.02em", fontSize: "clamp(2rem, 4.6vw, 3.6rem)", lineHeight: "1.04" }}>The route</h2>
 </div>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "28px 48px", alignItems: "stretch" }}>
-<figure style={{ flex: "3 1 520px", minWidth: "0", margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src={v.imgSrc} alt={v.imgAlt} style={{ width: "100%", aspectRatio: "16 / 9", objectFit: v.imgFit, background: "#1b1a17" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>{v.imgCap}</figcaption></figure>
+<figure style={{ flex: "3 1 520px", minWidth: "0", margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src={v.imgSrc} alt={v.imgAlt} style={{ width: "100%", aspectRatio: "16 / 9", objectFit: v.imgFit, background: "#1b1a17" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>{v.imgCap}</figcaption></figure>
 <div style={{ flex: "2 1 300px", minWidth: "0", display: "flex", flexDirection: "column", gap: "16px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#66625a" }}>{v.count}</p>
 <p style={{ margin: "0", fontFamily: "var(--font-archivo), 'Arial Narrow', sans-serif", fontWeight: "800", fontStyle: "italic", letterSpacing: "-0.02em", fontSize: "clamp(2rem, 4vw, 3.4rem)", lineHeight: "1", color: "#d40511" }}>{v.kicker}</p>
@@ -75,8 +75,8 @@ export default function DhlPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>A drum inside the warehouse. The speaker stands at the centre on a low disc and the team sits around on three steps, close enough to be spoken to and not presented at.</p>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: "16px" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/3592cc7edd80b5921db8fb1f6df09703.jpg" alt="Render of a speaker on the round yellow disc with the screen reading Excellence. Simply delivered. and people seated on stepped benches" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>The centre disc</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/b0e8c2ad255b894e0dbc5d326d974459.jpg" alt="Render from behind the speaker looking at colleagues seated on stepped sand-coloured benches with red cushions" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>Three steps of seating</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/3592cc7edd80b5921db8fb1f6df09703.jpg" alt="Render of a speaker on the round yellow disc with the screen reading Excellence. Simply delivered. and people seated on stepped benches" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>The centre disc</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/b0e8c2ad255b894e0dbc5d326d974459.jpg" alt="Render from behind the speaker looking at colleagues seated on stepped sand-coloured benches with red cushions" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66625a" }}>Three steps of seating</figcaption></figure>
 </div>
 </section>
 

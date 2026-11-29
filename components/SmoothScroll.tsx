@@ -24,6 +24,8 @@ export default function SmoothScroll({
       smoothWheel: true,
       touchMultiplier: 1.5,
       anchors: true,
+      // Let sideways-scrolling areas (the gallery walls) scroll on their own.
+      allowNestedScroll: true,
     });
     lenisRef.current = lenis;
 

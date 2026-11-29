@@ -6,7 +6,7 @@ renderVals() {
 var self = this;
 var s = this.state || {};
 if (!self._f) { self._f = {}; }
-var kinds = ['Product launch', 'Movie launch', 'Promotion or activation', 'Wedding', 'Museum or exhibition', 'Corporate event', 'Garden or landscape', 'Something else'];
+var kinds = ['Product launch', 'Movie premiere', 'Promotion or activation', 'Wedding', 'Museum or exhibition', 'Corporate event', 'Garden or landscape', 'Something else'];
 var needs = ['Concept and creative direction', 'Spatial design and 3D', 'Technical drawings', 'Illustration and graphics', 'Lighting design', 'Site supervision', 'Not sure yet'];
 var budgets = ['Under 250k EGP', '250k to 1M EGP', '1M to 5M EGP', 'Over 5M EGP', 'Prefer to discuss'];
 var kind = s.kind || '';

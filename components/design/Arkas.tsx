@@ -23,7 +23,7 @@ export default function ArkasPage() {
 
 <section id="top" style={{ padding: "clamp(48px, 8vw, 104px) clamp(20px, 4vw, 56px) 48px", display: "flex", flexDirection: "column", gap: "28px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#4f6379" }}>12 · Exhibition booth · Promotion · 2025</p>
-<img data-logo="1" src="/media/0eaeae40e4cf6b0c8e6d232940f3f759.png" alt="Arkas Line" style={{ alignSelf: "flex-start", height: "70px", width: "auto", maxWidth: "100%" }} />
+<img decoding="async" data-logo="1" src="/media/0eaeae40e4cf6b0c8e6d232940f3f759.png" alt="Arkas Line" style={{ alignSelf: "flex-start", height: "70px", width: "auto", maxWidth: "100%" }} />
 <h1 style={{ margin: "0", fontFamily: "var(--font-dm-serif-display), Georgia, serif", fontWeight: "400", letterSpacing: "0", fontSize: "clamp(2.6rem, 8vw, 7.4rem)", lineHeight: "0.98" }}>Arkas <em style={{ color: "#1b63c6" }}>Booth</em></h1>
 <p style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontStyle: "italic", fontWeight: "300", fontSize: "clamp(1.4rem, 2.6vw, 2.2rem)", lineHeight: "1.2" }}>One stand, three companies</p>
 <p style={{ margin: "0", maxWidth: "680px", fontSize: "1.25rem", lineHeight: "1.55" }}>Arkas Line, Seaglory Shipping Agency Egypt and Finmar share a single footprint. Each needed its own front door. The stand gives every one of them a face, and one curve to hold them together.</p>
@@ -31,7 +31,7 @@ export default function ArkasPage() {
 </section>
 
 <div aria-hidden="true" style={{ overflow: "hidden", padding: "0 0 20px" }}><svg viewBox="0 0 1560 40" preserveAspectRatio="none" style={{ display: "block", width: "calc(100% + 120px)", height: "36px" }} className="wave"><path d="M0 20 q30 -18 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#1b63c6" strokeWidth="2" /></svg></div>
-<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><img src="/media/4a84ffd1c970fea2c238e285f28e3629.jpg" alt="Render of the stand from the front: a curved white fascia reading Arkas Line over an open lounge with a timber-framed pergola on the right" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /></section>
+<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><img decoding="async" src="/media/4a84ffd1c970fea2c238e285f28e3629.jpg" alt="Render of the stand from the front: a curved white fascia reading Arkas Line over an open lounge with a timber-framed pergola on the right" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} /></section>
 
 <section style={{ display: "flex", flexWrap: "wrap", gap: "48px 72px", padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)" }}>
 <dl style={{ flex: "1 1 300px", margin: "0", display: "flex", flexDirection: "column" }}>
@@ -54,8 +54,8 @@ export default function ArkasPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>One curve runs through the plan and everything else answers to it.</p>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: "16px" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/82e721de1569ebe2b00ef5bd5e700d68.jpg" alt="Hand-drawn isometric of the stand with the names Arkas, Seaglory and Finmar marked on three different sides and a ring canopy at the centre" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "contain", background: "#ffffff" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Sketch, with the three sides named</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/9845585a3e83d9f9afe3e24d834baf54.jpg" alt="Floor plan showing a sweeping curved partition, round cafe tables, planters and corner seating" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "contain", background: "#ffffff" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Plan</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/82e721de1569ebe2b00ef5bd5e700d68.jpg" alt="Hand-drawn isometric of the stand with the names Arkas, Seaglory and Finmar marked on three different sides and a ring canopy at the centre" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "contain", background: "#ffffff" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Sketch, with the three sides named</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/9845585a3e83d9f9afe3e24d834baf54.jpg" alt="Floor plan showing a sweeping curved partition, round cafe tables, planters and corner seating" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "contain", background: "#ffffff" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Plan</figcaption></figure>
 </div>
 </section>
 
@@ -73,7 +73,7 @@ export default function ArkasPage() {
 <p aria-live="polite" style={{ margin: "0", maxWidth: "760px", fontSize: "1.25rem" }}>{v.note}</p>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
 {(v.stages || []).map((sg: any, i_sg: number) => (<Fragment key={i_sg}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src={sg.src} alt={sg.alt} style={{ width: "100%", aspectRatio: "4 / 3", objectFit: sg.fit, background: sg.bg }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>{sg.cap}</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src={sg.src} alt={sg.alt} style={{ width: "100%", aspectRatio: "4 / 3", objectFit: sg.fit, background: sg.bg }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>{sg.cap}</figcaption></figure>
 </Fragment>))}
 </div>
 </section>
@@ -85,9 +85,9 @@ export default function ArkasPage() {
 <p style={{ margin: "0", fontSize: "1.125rem" }}>A back-lit wall map of the shipping routes sits behind the lounge, with a timber frame and planting facing the aisle.</p>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "16px" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/38ecc1137e87b899bd1206b3806bfd07.jpg" alt="Built stand interior: a glowing blue and white world map wall with route labels, planting and round tables in front" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>The route map, built</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/8ccf936e8b38500191873ab9f8f47bc5.jpg" alt="The built stand from the aisle: a tall timber frame with a grid of white rods, planting at its base and the map wall beyond" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Timber frame and planting, from the aisle</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img src="/media/ff08017dd5ce369f9763d2ab8a220b3f.jpg" alt="Render of a ribbed blue-grey hospitality counter with shelves and planting behind" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Hospitality counter, render</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/38ecc1137e87b899bd1206b3806bfd07.jpg" alt="Built stand interior: a glowing blue and white world map wall with route labels, planting and round tables in front" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>The route map, built</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/8ccf936e8b38500191873ab9f8f47bc5.jpg" alt="The built stand from the aisle: a tall timber frame with a grid of white rods, planting at its base and the map wall beyond" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Timber frame and planting, from the aisle</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/ff08017dd5ce369f9763d2ab8a220b3f.jpg" alt="Render of a ribbed blue-grey hospitality counter with shelves and planting behind" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4f6379" }}>Hospitality counter, render</figcaption></figure>
 </div>
 </section>
 
