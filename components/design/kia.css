@@ -1,0 +1,12 @@
+/* KIA EV launch project page — styles scoped to .pg-kia */
+.pg-kia{margin:0;background:#06080c}
+.pg-kia a{color:#eef2f6}
+.pg-kia a:hover{color:#7cc4ff}
+.pg-kia img{display:block}
+@keyframes chase{0%,45%,100%{opacity:.12}12%{opacity:1}}
+.pg-kia .carsprite{background-image:url(/media/a430bb70efff0cf82ad5fd0d9e2e213d.jpg);background-size:800% 800%;background-repeat:no-repeat}
+.pg-kia .chase{opacity:.12;animation:chase 2.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.pg-kia .chase{animation:none;opacity:.5}
+}
+
+html:has(.pg-kia),html:has(.pg-kia) body{background:#06080c}

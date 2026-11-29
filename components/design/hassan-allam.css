@@ -1,0 +1,8 @@
+/* Hassan Allam booth project page — styles scoped to .pg-hassan-allam */
+.pg-hassan-allam{margin:0;background:#efebe4}
+.pg-hassan-allam a{color:#23211d}
+.pg-hassan-allam a:hover{color:#8c6a3f}
+.pg-hassan-allam img{display:block}
+
+
+html:has(.pg-hassan-allam),html:has(.pg-hassan-allam) body{background:#efebe4}

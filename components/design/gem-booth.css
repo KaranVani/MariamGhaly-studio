@@ -1,0 +1,15 @@
+/* GEM Children&#39;s Museum photo booth project page — styles scoped to .pg-gem-booth */
+.pg-gem-booth{margin:0;background:#f4ecdb}
+.pg-gem-booth a{color:#22303c}
+.pg-gem-booth a:hover{color:#2a668f}
+.pg-gem-booth img{display:block}
+@keyframes printout{from{transform:translateY(-40px) rotate(0deg);opacity:0}to{transform:translateY(0) rotate(-2.5deg);opacity:1}}
+.pg-gem-booth .printed{animation:printout .7s ease-out both}
+@media (prefers-reduced-motion: reduce){.pg-gem-booth .printed{animation:none;transform:rotate(-2.5deg)}
+}
+@keyframes catHopA{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-14px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+@keyframes catHopB{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-14px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+@media (prefers-reduced-motion: reduce){.pg-gem-booth button img{animation:none !important}
+}
+
+html:has(.pg-gem-booth),html:has(.pg-gem-booth) body{background:#f4ecdb}

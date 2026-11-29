@@ -1,0 +1,52 @@
+/* Mariam Ghaly Studio: home — styles scoped to .pg-home */
+.pg-home{margin:0;background:#ece9e2}
+.pg-home a{color:#16150f}
+.pg-home a:hover{color:#8a4b2f}
+.pg-home img{display:block}
+.pg-home input,.pg-home textarea{font:inherit}
+.pg-home input:focus-visible,.pg-home textarea:focus-visible,.pg-home button:focus-visible,.pg-home a:focus-visible{outline:2px solid #8a4b2f;outline-offset:2px}
+@keyframes hfade{0%{opacity:0}4%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
+.pg-home .hreel img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:hfade 20s linear infinite}
+.pg-home .hreel img:nth-child(2){animation-delay:5s}
+.pg-home .hreel img:nth-child(3){animation-delay:10s}
+.pg-home .hreel img:nth-child(4){animation-delay:15s}
+@media (prefers-reduced-motion: reduce){.pg-home .hreel img{animation:none}
+.pg-home .hreel img:first-child{opacity:1}
+}
+.pg-home .tile:hover img{transform:scale(1.03)}
+.pg-home .tile img{transition:transform .6s ease}
+.pg-home .tov{opacity:0;transition:opacity .3s ease}
+.pg-home .tile:hover .tov,.pg-home .tile:focus-visible .tov{opacity:1}
+.pg-home .tile img{transition:transform .5s ease}
+.pg-home .tile:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion: reduce){.pg-home .tov,.pg-home .tile img{transition:none}
+.pg-home .tile:hover img{transform:none}
+}
+.pg-home .clg{filter:grayscale(1) brightness(0);opacity:.78;transition:filter .3s ease,opacity .3s ease}
+.pg-home .clg:hover{filter:none;opacity:1}
+.pg-home .clg-ink:hover{filter:grayscale(1) brightness(0)}
+.pg-home .clgrid{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #c9c4b8;border-left:1px solid #c9c4b8}
+.pg-home .clgrid li{display:flex;align-items:center;justify-content:center;height:128px;padding:20px;box-sizing:border-box;border-right:1px solid #c9c4b8;border-bottom:1px solid #c9c4b8}
+@media (max-width: 900px){.pg-home .clgrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width: 520px){.pg-home .clgrid{grid-template-columns:repeat(2,1fr)}.pg-home .clgrid li{height:104px}.pg-home .clgrid img{transform:scale(.85)}}
+.pg-home .clgrid img{width:auto;max-width:100%;object-fit:contain}
+.pg-home .pdesc{opacity:0;transition:opacity .3s ease}
+.pg-home .pstep:hover .pdesc,.pg-home .pstep:focus .pdesc,.pg-home .pstep:focus-within .pdesc{opacity:1}
+@media (hover: none){.pg-home .pdesc{opacity:1;background:linear-gradient(transparent 35%,rgba(22,21,15,.88)) !important}
+}
+@media (prefers-reduced-motion: reduce){.pg-home .clg,.pg-home .pdesc{transition:none}
+}
+@keyframes vboil{0%{filter:url(#rg1)}34%{filter:url(#rg2)}67%{filter:url(#rg3)}}
+.pg-home .vboil{filter:url(#rg1);animation:vboil .75s steps(1) infinite}
+@keyframes vd0{0%,100%{transform:translate(0,0)}50%{transform:translate(7px,-5px)}}
+@keyframes vd1{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,6px)}}
+@keyframes vd2{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,7px)}}
+@keyframes vd3{0%,100%{transform:translate(0,0)}50%{transform:translate(-7px,-4px)}}
+.pg-home .vd0{animation:vd0 9s ease-in-out infinite}
+.pg-home .vd1{animation:vd1 11s ease-in-out infinite}
+.pg-home .vd2{animation:vd2 8s ease-in-out infinite}
+.pg-home .vd3{animation:vd3 10s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.pg-home .vboil,.pg-home .vd0,.pg-home .vd1,.pg-home .vd2,.pg-home .vd3{animation:none}
+}
+
+html:has(.pg-home),html:has(.pg-home) body{background:#ece9e2}

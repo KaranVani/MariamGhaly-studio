@@ -1,0 +1,11 @@
+/* Arkas booth project page — styles scoped to .pg-arkas */
+.pg-arkas{margin:0;background:#f4f7fa}
+.pg-arkas a{color:#0d2340}
+.pg-arkas a:hover{color:#1b63c6}
+.pg-arkas img{display:block}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+.pg-arkas .wave{animation:drift 9s linear infinite}
+@media (prefers-reduced-motion: reduce){.pg-arkas .wave{animation:none}
+}
+
+html:has(.pg-arkas),html:has(.pg-arkas) body{background:#f4f7fa}

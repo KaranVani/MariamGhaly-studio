@@ -1,0 +1,8 @@
+/* AI Time Machine, GEM hackathon project page — styles scoped to .pg-gem-time-machine */
+.pg-gem-time-machine{margin:0;background:#0d1b26}
+.pg-gem-time-machine a{color:#f1ede4}
+.pg-gem-time-machine a:hover{color:#ff9a52}
+.pg-gem-time-machine img{display:block}
+
+
+html:has(.pg-gem-time-machine),html:has(.pg-gem-time-machine) body{background:#0d1b26}

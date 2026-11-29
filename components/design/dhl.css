@@ -1,0 +1,8 @@
+/* DHL CEO facility visit project page — styles scoped to .pg-dhl */
+.pg-dhl{margin:0;background:#f7f4ec}
+.pg-dhl a{color:#1b1a17}
+.pg-dhl a:hover{color:#d40511}
+.pg-dhl img{display:block}
+
+
+html:has(.pg-dhl),html:has(.pg-dhl) body{background:#f7f4ec}

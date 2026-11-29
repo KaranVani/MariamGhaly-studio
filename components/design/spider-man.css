@@ -1,0 +1,7 @@
+/* Spider-Man: Brand New Day premiere project page — styles scoped to .pg-spider-man */
+.pg-spider-man{margin:0;background:#0a0c12}
+.pg-spider-man a{color:#f2efe8}
+.pg-spider-man a:hover{color:#ff5a5a}
+.pg-spider-man img{display:block}
+
+html:has(.pg-spider-man),html:has(.pg-spider-man) body{background:#0a0c12}

@@ -1,0 +1,8 @@
+/* Shemu harvest season family day project page — styles scoped to .pg-gem-shemu */
+.pg-gem-shemu{margin:0;background:#f3ead0}
+.pg-gem-shemu a{color:#2a2a1c}
+.pg-gem-shemu a:hover{color:#4d5e24}
+.pg-gem-shemu img{display:block}
+
+
+html:has(.pg-gem-shemu),html:has(.pg-gem-shemu) body{background:#f3ead0}

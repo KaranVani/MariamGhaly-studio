@@ -1,0 +1,14 @@
+/* OPPO Reno15 launch project page — styles scoped to .pg-oppo */
+.pg-oppo{margin:0;background:#070912}
+.pg-oppo a{color:#f2f3f7}
+.pg-oppo a:hover{color:#7ee8d2}
+.pg-oppo img{display:block}
+@keyframes zoomin{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes risein{from{transform:translateY(56px)}to{transform:translateY(0)}}
+@media (prefers-reduced-motion: no-preference){@supports (animation-timeline: view()){.pg-oppo .zoom{animation:zoomin linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+.pg-oppo .rise{animation:risein linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+
+}
+}
+
+html:has(.pg-oppo),html:has(.pg-oppo) body{background:#070912}

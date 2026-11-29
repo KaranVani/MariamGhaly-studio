@@ -86,3 +86,7 @@ thumb
 sketch
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,nextjs,react
+
+# Raw project media (videos, PSD/PDF/3dm sources, renders). Kept on disk, too
+# large for GitHub; the site only uses files under public/.
+/visual content/

@@ -1,4 +1,8 @@
-@import "tailwindcss";
+/* Tailwind theme + utilities, without Preflight: the page designs set their own
+   element styles and expect browser defaults underneath. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
 
 @theme {
   --color-bone: #ece9e2;
@@ -29,6 +33,7 @@ html {
 }
 
 body {
+  margin: 0;
   background-color: var(--color-bone);
   color: var(--color-ink);
   font-family: var(--font-sans);
