@@ -12,7 +12,7 @@ export default function GemPage() {
     <div className="pg-gem" style={{ background: "#efe7d8", color: "#1d1a14", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -51,7 +51,7 @@ export default function GemPage() {
 <p style={{ margin: "0", fontSize: "1.125rem", maxWidth: "520px" }}>A first-place concept that lets visitors meet Egyptian history face to face through AI.</p>
 <Link href="/work/grand-egyptian-museum/ai-time-machine" style={{ alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: "10px", minHeight: "48px", padding: "0 24px", borderRadius: "999px", background: "#1d1a14", color: "#efe7d8", textDecoration: "none", fontSize: "0.8rem", fontWeight: "600", letterSpacing: "0.12em", textTransform: "uppercase" }}>Open project <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></Link>
 </div>
-<div style={{ flex: "1 1 340px", minWidth: "0" }}><div style={{ maxWidth: "320px", margin: "0 auto" }}><video src="/media/e7d52c51dbf98b3bf4510b63b7e3c318.mp4" aria-label="Screen recording of the AI Time Machine prototype" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div></div>
+<div style={{ flex: "1 1 340px", minWidth: "0" }}><div style={{ maxWidth: "320px", margin: "0 auto" }}><video src="/media/e7d52c51dbf98b3bf4510b63b7e3c318.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/e7d52c51dbf98b3bf4510b63b7e3c318.jpg" aria-label="Screen recording of the AI Time Machine prototype" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div></div>
 </article>
 <article style={{ display: "flex", flexWrap: "wrap", gap: "32px 64px", alignItems: "center", padding: "clamp(40px, 6vw, 72px) 0", borderTop: "1px solid #cbbfa8" }}>
 <div style={{ flex: "1 1 340px", minWidth: "0" }}><img decoding="async" src="/media/c0bce457f1a102a9d9f5a17de3fb91c8.jpg" alt="Photo booth kiosk with an illustrated screen inviting visitors to capture the moment" style={{ width: "100%", maxWidth: "380px", margin: "0 auto", aspectRatio: "9 / 16", objectFit: "cover" }} /></div>

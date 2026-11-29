@@ -13,7 +13,7 @@ export default function DhlPage() {
     <div className="pg-dhl" style={{ background: "#f7f4ec", color: "#1b1a17", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -30,7 +30,7 @@ export default function DhlPage() {
 <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}><span style={{ display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", border: "1px solid #dcd6c8", borderRadius: "999px", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase" }}><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></svg>Experiential</span><span style={{ display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", border: "1px solid #dcd6c8", borderRadius: "999px", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase" }}><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" /><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>Technical</span></div>
 </section>
 
-<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><div style={{ borderBottom: "10px solid #ffcc00" }}><video src="/media/f8b6a034617fab2c604d5497f8c04e04.mp4" aria-label="Film of the visit: the branded entrance, the walk through the facility and the gathering in the round" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video></div></section>
+<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><div style={{ borderBottom: "10px solid #ffcc00" }}><video src="/media/f8b6a034617fab2c604d5497f8c04e04.mp4" poster="/media/posters/f8b6a034617fab2c604d5497f8c04e04.jpg" aria-label="Film of the visit: the branded entrance, the walk through the facility and the gathering in the round" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video></div></section>
 
 <section style={{ display: "flex", flexWrap: "wrap", gap: "48px 72px", padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)" }}>
 <dl style={{ flex: "1 1 300px", margin: "0", display: "flex", flexDirection: "column" }}>

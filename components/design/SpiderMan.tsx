@@ -12,7 +12,7 @@ export default function SpiderManPage() {
     <div className="pg-spider-man" style={{ background: "#0a0c12", color: "#f2efe8", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -184,8 +184,8 @@ Artistic direction</span>
 <h2 style={{ margin: "0", fontFamily: "var(--font-anton), Impact, sans-serif", fontWeight: "400", fontSize: "clamp(2.2rem, 5vw, 4rem)", lineHeight: "0.95", textTransform: "uppercase" }}>The plaza, in motion</h2>
 </div>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "20px", alignItems: "flex-start" }}>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px", flex: "3 1 480px", minWidth: "0" }}><video src="/media/844bbf76b40437413f00a0dd7f82dc6f.mp4" aria-label="Clip from the 360 booth, the camera orbiting a guest inside the cut-out skyline" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9adba" }}>The 360° skyline booth</figcaption></figure>
-<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px", flex: "1 1 220px", minWidth: "0", maxWidth: "340px" }}><video src="/media/d141de71acd1e9922bedbc581ff5cc46.mp4" aria-label="Vertical reel from premiere night" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9adba" }}>Premiere night reel</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px", flex: "3 1 480px", minWidth: "0" }}><video src="/media/844bbf76b40437413f00a0dd7f82dc6f.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/844bbf76b40437413f00a0dd7f82dc6f.jpg" aria-label="Clip from the 360 booth, the camera orbiting a guest inside the cut-out skyline" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9adba" }}>The 360° skyline booth</figcaption></figure>
+<figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px", flex: "1 1 220px", minWidth: "0", maxWidth: "340px" }}><video src="/media/d141de71acd1e9922bedbc581ff5cc46.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/d141de71acd1e9922bedbc581ff5cc46.jpg" aria-label="Vertical reel from premiere night" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a9adba" }}>Premiere night reel</figcaption></figure>
 </div>
 </section>
 

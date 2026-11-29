@@ -37,6 +37,13 @@ export function useDesignLogic(Logic: new () => DCLogic): Vals {
 
   useEffect(() => {
     inst.componentDidMount?.();
+    // React leaves `muted` out of the server HTML, so some browsers refuse to
+    // autoplay until it is set. Mute and start every autoplay video once mounted.
+    document.querySelectorAll<HTMLVideoElement>("video[autoplay]").forEach((video) => {
+      if (video.srcObject) return; // the photo booth's live camera manages itself
+      video.muted = true;
+      video.play().catch(() => {});
+    });
     return () => inst.componentWillUnmount?.();
   }, [inst]);
 

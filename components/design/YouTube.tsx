@@ -13,7 +13,7 @@ export default function YouTubePage() {
     <div className="pg-you-tube" style={{ background: "#ffffff", color: "#0f0f0f", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -100,7 +100,7 @@ export default function YouTubePage() {
 <h2 style={{ margin: "0", fontFamily: "var(--font-archivo), 'Arial Narrow', sans-serif", fontStretch: "75%", fontWeight: "800", letterSpacing: "-0.02em", textTransform: "uppercase", fontSize: "clamp(2rem, 4.6vw, 3.6rem)", lineHeight: "1.04" }}>Full time</h2>
 <p style={{ margin: "0", fontSize: "1.125rem" }}>The room when the match was on.</p>
 </div>
-<div style={{ maxWidth: "360px" }}><video src="/media/f2089109b3a0a6e78ce55cb20d4d1e3a.mp4" aria-label="Reel from the night: creators reacting to the match in the ballroom" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
+<div style={{ maxWidth: "360px" }}><video src="/media/f2089109b3a0a6e78ce55cb20d4d1e3a.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/f2089109b3a0a6e78ce55cb20d4d1e3a.jpg" aria-label="Reel from the night: creators reacting to the match in the ballroom" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
 </section>
 
 <Link href="/work/ritz-carlton-wedding" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #dedede" }}>

@@ -13,7 +13,7 @@ export default function MadaarPage() {
     <div className="pg-madaar" style={{ background: "#0f0d0b", color: "#f1e6d2", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -31,7 +31,7 @@ export default function MadaarPage() {
 </section>
 
 <div aria-hidden="true" style={{ padding: "0 clamp(20px, 4vw, 56px) 28px" }}><svg viewBox="0 0 600 70" preserveAspectRatio="none" style={{ display: "block", width: "100%", height: "clamp(40px, 7vw, 90px)" }}><polyline className="seam" points="0,56 110,18 205,54 330,8 425,48 520,22 600,34" fill="none" stroke="#e0a93f" strokeWidth="2" strokeLinejoin="miter" vectorEffect="non-scaling-stroke" /></svg></div>
-<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><video src="/media/4f3dd5543de837457007a7ee29d1ad3a.mp4" aria-label="Event film: arrivals, the folded photo moments, the signing speech and the dinner" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Event film by Revolve 360</p></section>
+<section style={{ padding: "0 clamp(20px, 4vw, 56px)" }}><video src="/media/4f3dd5543de837457007a7ee29d1ad3a.mp4" poster="/media/posters/4f3dd5543de837457007a7ee29d1ad3a.jpg" aria-label="Event film: arrivals, the folded photo moments, the signing speech and the dinner" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b3a78f" }}>Event film by Revolve 360</p></section>
 
 <section style={{ display: "flex", flexWrap: "wrap", gap: "48px 72px", padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)" }}>
 <dl style={{ flex: "1 1 300px", margin: "0", display: "flex", flexDirection: "column" }}>

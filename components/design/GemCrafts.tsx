@@ -13,7 +13,7 @@ export default function GemCraftsPage() {
     <div className="pg-gem-crafts" style={{ background: "#f7f3ea", color: "#12393b", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
 <header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<Link href="/" style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: "1.25rem", textDecoration: "none" }}>Mariam Ghaly Studio</Link>
+<span className="home-mark-space" aria-hidden="true" />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -78,7 +78,7 @@ export default function GemCraftsPage() {
 <img decoding="async" src="/media/f56f9617f8987cb69fee584f40d996a1.jpg" alt="Scanned watercolour of a hand weaving a basket" style={{ width: "100%", aspectRatio: "3 / 2", objectFit: "contain", background: "#ffffff" }} />
 <img decoding="async" src="/media/fe9bb930225161ad7636a7c651142cc4.jpg" alt="Scanned watercolour of a tabla drum and two frame drums" style={{ width: "100%", aspectRatio: "3 / 2", objectFit: "contain", background: "#ffffff" }} />
 </div>
-<div style={{ maxWidth: "320px" }}><video src="/media/3670194ce3c81861d772c3f1d3d5972b.mp4" aria-label="The painting desk: palettes, brushes and watercolour paper" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>The desk</p></div>
+<div style={{ maxWidth: "320px" }}><video src="/media/3670194ce3c81861d772c3f1d3d5972b.mp4" poster="/media/posters/3670194ce3c81861d772c3f1d3d5972b.jpg" aria-label="The painting desk: palettes, brushes and watercolour paper" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>The desk</p></div>
 </section>
 
 <section style={{ padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)", background: "#eaf0ea", display: "flex", flexDirection: "column", gap: "40px" }}>
@@ -141,8 +141,8 @@ export default function GemCraftsPage() {
 </Fragment>))}
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 300px))", gap: "16px" }}>
-<div><video src="/media/16bf670e637fbe59156477b4e8402fba.mp4" aria-label="The storyteller on stage in front of a painted backdrop, filmed from the bean bags" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
-<div><video src="/media/c2b4f08f4b90af12b698f8a34db08a89.mp4" aria-label="A second painted backdrop on the stage screen during the show" controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
+<div><video src="/media/16bf670e637fbe59156477b4e8402fba.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/16bf670e637fbe59156477b4e8402fba.jpg" aria-label="The storyteller on stage in front of a painted backdrop, filmed from the bean bags" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
+<div><video src="/media/c2b4f08f4b90af12b698f8a34db08a89.mp4" autoPlay={true} muted={true} loop={true} playsInline={true} poster="/media/posters/c2b4f08f4b90af12b698f8a34db08a89.jpg" aria-label="A second painted backdrop on the stage screen during the show" controls={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video></div>
 </div>
 </section>
 
@@ -159,7 +159,7 @@ export default function GemCraftsPage() {
 <figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/4d1ddb70e3814749b3cb6dddddcf55f4.jpg" alt="The Pottery poster on its stand in blue evening light" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>Pottery, after dark</figcaption></figure>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
-<div><video src="/media/cecb4d38376b5711b9cd1bbf55aa107a.mp4" aria-label="A table of handmade jewellery beside the jewellery poster" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>The jewellery table</p></div>
+<div><video src="/media/cecb4d38376b5711b9cd1bbf55aa107a.mp4" poster="/media/posters/cecb4d38376b5711b9cd1bbf55aa107a.jpg" aria-label="A table of handmade jewellery beside the jewellery poster" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "9 / 16", objectFit: "cover", background: "#000" }}></video><p style={{ margin: "10px 0 0", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>The jewellery table</p></div>
 <figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/c8b7bb93bdc23493dc1a84057289dc94.jpg" alt="A baker at a clay oven on woven rugs, with a hand holding a round of dough" style={{ width: "100%", aspectRatio: "9 / 16", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>Bread at the clay oven</figcaption></figure>
 <figure style={{ margin: "0", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src="/media/411eab7c17a245dabf4112d1f6f49370.jpg" alt="The Kites Making poster on a lime green stand under pink evening light" style={{ width: "100%", aspectRatio: "9 / 16", objectFit: "cover" }} /><figcaption style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>Kites, after dark</figcaption></figure>
 </div>
