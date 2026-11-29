@@ -121,7 +121,7 @@ export default function GalleryPage() {
 </section>
 
 <footer style={{ padding: "32px clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9c4b8", display: "flex", flexWrap: "wrap", gap: "12px 32px", justifyContent: "space-between", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>
-<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><span>@mariamghalys</span>
+<span>Mariam Ghaly Studio · Cairo</span><a href="mailto:mariammghaly@gmail.com" style={{ padding: "8px 0" }}>mariammghaly@gmail.com</a><a href="https://www.instagram.com/mariamghalys/" target="_blank" rel="noopener noreferrer" style={{ padding: "8px 0" }}>@mariamghalys</a>
 </footer>
 </div>
   );
