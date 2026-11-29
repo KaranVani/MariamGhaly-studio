@@ -1,20 +1,9 @@
 // Behaviour for the Yousra page, ported from the design canvas.
 import { DCLogic } from "@/lib/design-logic";
 
+// The plan stages play on their own through components/AutoCycle.tsx, like
+// every other tab group on the site.
 export default class YousraLogic extends DCLogic {
-componentDidMount() {
-var self = this;
-var still = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (this.props.autoPlayPlan === false || still) { return; }
-this.timer = setInterval(function () {
-var s = self.state || {};
-if (s.held) { return; }
-self.setState({ step: ((s.step || 0) + 1) % 4 });
-}, 2800);
-}
-componentWillUnmount() {
-if (this.timer) { clearInterval(this.timer); }
-}
 renderVals() {
 var self = this;
 var s = this.state || {};

@@ -5,7 +5,7 @@
 .pg-gallery img{display:block}
 .pg-gallery input,.pg-gallery textarea{font:inherit}
 .pg-gallery input:focus-visible,.pg-gallery textarea:focus-visible,.pg-gallery button:focus-visible,.pg-gallery a:focus-visible{outline:2px solid #8a4b2f;outline-offset:2px}
-.pg-gallery .wall{display:flex;align-items:flex-start;overflow-y:hidden;overscroll-behavior-x:contain;gap:clamp(36px,5vw,72px);overflow-x:auto;padding:70px clamp(20px,6vw,90px) 170px;background:radial-gradient(ellipse 520px 380px at 30% 0,rgba(255,250,235,.9),rgba(255,250,235,0) 70%),radial-gradient(ellipse 520px 380px at 75% 0,rgba(255,250,235,.9),rgba(255,250,235,0) 70%),#e7e3da}
+.pg-gallery .wall{display:flex;align-items:flex-start;overflow-y:hidden;overscroll-behavior-x:contain;gap:clamp(22px,2.6vw,40px);overflow-x:auto;padding:70px clamp(20px,6vw,90px) 170px;background:radial-gradient(ellipse 520px 380px at 30% 0,rgba(255,250,235,.9),rgba(255,250,235,0) 70%),radial-gradient(ellipse 520px 380px at 75% 0,rgba(255,250,235,.9),rgba(255,250,235,0) 70%),#e7e3da}
 .pg-gallery .floor{height:54px;background:linear-gradient(#b89f7f,#8f7654);border-top:6px solid #f4f1ea}
 .pg-gallery .walltext{flex:none;width:min(300px,70vw)}
 .pg-gallery .piece{position:relative;flex:none;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:inherit;text-align:left}
@@ -16,8 +16,16 @@
 .pg-gallery .piece:hover .plac,.pg-gallery .piece:focus-visible .plac,.pg-gallery .piece:focus .plac{opacity:1;transform:translateY(0)}
 .pg-gallery .piece:hover .frame,.pg-gallery .piece:focus-visible .frame{transform:translateY(-6px) scale(1.02);box-shadow:0 28px 40px -14px rgba(22,21,15,.5),0 2px 4px rgba(22,21,15,.25)}
 .pg-gallery .num{position:absolute;right:-23px;top:-23px;width:26px;height:26px;border-radius:50%;background:#16150f;color:#ece9e2;font-size:.7rem;font-weight:600;display:flex;align-items:center;justify-content:center;z-index:2}
-@media (max-width: 600px){.pg-gallery .wall{padding:44px 20px 150px;gap:36px}.pg-gallery .walltext{width:min(240px,64vw)}}
+@media (max-width: 600px){.pg-gallery .wall{padding:44px 20px 150px;gap:24px}.pg-gallery .walltext{width:min(240px,64vw)}}
 @media (prefers-reduced-motion: reduce){.pg-gallery .frame,.pg-gallery .plac{transition:none}
 }
 
 html:has(.pg-gallery),html:has(.pg-gallery) body{background:#ece9e2}
+
+/* Scroll hint: a nudging arrow at the right of each wall, gone once the wall is scrolled or fits. */
+.pg-gallery .wall-room{position:relative}
+.pg-gallery .wall-hint{position:absolute;right:clamp(12px,2vw,28px);top:calc(50% - 27px);transform:translateY(-50%);display:flex;align-items:center;gap:8px;padding:10px 14px 10px 16px;border-radius:999px;background:rgba(22,21,15,.82);color:#ece9e2;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;pointer-events:none;transition:opacity .4s ease;z-index:4}
+.pg-gallery .wall-hint svg{animation:wallNudge 1.4s ease-in-out infinite}
+.pg-gallery .wall-scrolled .wall-hint,.pg-gallery .wall-fits .wall-hint{opacity:0}
+@keyframes wallNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@media (prefers-reduced-motion: reduce){.pg-gallery .wall-hint svg{animation:none}}

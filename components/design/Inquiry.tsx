@@ -32,7 +32,7 @@ export default function InquiryPage() {
 <div style={{ flex: "2 1 480px", minWidth: "0", display: "flex", flexDirection: "column", gap: "36px" }}>
 <fieldset style={{ margin: "0", padding: "28px 0 0", border: "0", borderTop: "1px solid #c9c4b8", display: "flex", flexDirection: "column", gap: "16px" }}>
 <legend style={{ padding: "0", display: "flex", gap: "14px", alignItems: "baseline" }}><span style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>01</span><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.6rem" }}>What are you planning?</span></legend>
-<div role="group" aria-label="Kind of project" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+<div role="group" data-autocycle="off" aria-label="Kind of project" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.kinds || []).map((k: any, i_k: number) => (<Fragment key={i_k}>
 <button className="btn-anim" type="button" onClick={k.pick} aria-pressed={k.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: k.bg, color: k.fg }}>{k.label}</button>
 </Fragment>))}
@@ -41,7 +41,7 @@ export default function InquiryPage() {
 <fieldset style={{ margin: "0", padding: "28px 0 0", border: "0", borderTop: "1px solid #c9c4b8", display: "flex", flexDirection: "column", gap: "16px" }}>
 <legend style={{ padding: "0", display: "flex", gap: "14px", alignItems: "baseline" }}><span style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>02</span><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.6rem" }}>What do you need from the studio?</span></legend>
 <p style={{ margin: "0", color: "#5c574c" }}>Choose as many as apply.</p>
-<div role="group" aria-label="Services needed" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+<div role="group" data-autocycle="off" aria-label="Services needed" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.needs || []).map((nd: any, i_nd: number) => (<Fragment key={i_nd}>
 <button className="btn-anim" type="button" onClick={nd.pick} aria-pressed={nd.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: nd.bg, color: nd.fg }}>{nd.label}</button>
 </Fragment>))}
@@ -58,7 +58,7 @@ export default function InquiryPage() {
 <fieldset style={{ margin: "0", padding: "28px 0 0", border: "0", borderTop: "1px solid #c9c4b8", display: "flex", flexDirection: "column", gap: "16px" }}>
 <legend style={{ padding: "0", display: "flex", gap: "14px", alignItems: "baseline" }}><span style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>04</span><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.6rem" }}>Budget for design and build</span></legend>
 <p style={{ margin: "0", color: "#5c574c" }}>Optional. A range is enough to shape the first ideas.</p>
-<div role="group" aria-label="Budget range" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+<div role="group" data-autocycle="off" aria-label="Budget range" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.budgets || []).map((bg: any, i_bg: number) => (<Fragment key={i_bg}>
 <button className="btn-anim" type="button" onClick={bg.pick} aria-pressed={bg.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: bg.bg, color: bg.fg }}>{bg.label}</button>
 </Fragment>))}

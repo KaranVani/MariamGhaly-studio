@@ -80,7 +80,7 @@ Human-centred journey</span>
 <img decoding="async" src="/media/84d34f447824168f53774f95a1ac9fcb.jpg" alt="Zoning plan naming each room, with the Immersive Insta Theater as a circle at the centre" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "contain", opacity: v.op2, transition: "opacity 0.8s ease" }} />
 <img decoding="async" src="/media/yousra-3d-top-view.jpg" alt="Top view of the 3D model with the roof removed: the camera-shaped plan, the 360 theatre ring at its centre and the lit route around it" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "contain", opacity: v.op3, transition: "opacity 0.8s ease" }} />
 </div>
-<p style={{ margin: "0", fontSize: "0.875rem", color: "#b9aebb" }}>Plays on its own, like a looping film. Pick a stage to hold it.</p>
+<p style={{ margin: "0", fontSize: "0.875rem", color: "#b9aebb" }}>Plays on its own. Pick a stage to hold it.</p>
 </div>
 <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "24px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>The big idea</p>

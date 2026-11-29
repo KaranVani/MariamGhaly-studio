@@ -4,6 +4,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import Cursor from "@/components/Cursor";
 import Preloader from "@/components/Preloader";
 import HomeMark from "@/components/HomeMark";
+import AutoCycle from "@/components/AutoCycle";
 import { fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
@@ -33,6 +34,7 @@ export default function RootLayout({
         <Preloader />
         <Cursor />
         <HomeMark />
+        <AutoCycle />
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>

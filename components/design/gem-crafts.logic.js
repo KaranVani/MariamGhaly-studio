@@ -22,16 +22,20 @@ var zpages = [
 ];
 var icons = [['/media/08e5f61c1c9366a85f5b6ac47dfd8af3.png', 'Puppet'], ['/media/07a4083b144f94c665a4f6859088dacf.png', 'Drum'], ['/media/9f41c69c9586893b20c920c4008447da.png', 'Weaving'], ['/media/93e26ef9bdd27c1ce3a4c982933f41f7.png', 'Pot'], ['/media/f7cf8f491cb016718006dcb22bfc965c.png', 'Scarab'], ['/media/1dd218f105400d0397e4abc3ff877be4.png', 'Board game']];
 var spots = [[58.9, 18.9, -8], [77.7, 33.0, 6], [77.2, 60.8, -5], [59.3, 79.8, 9], [39.5, 62.7, -7], [40.0, 33.0, 4]];
-var zgo = function (n) { if (n < 0) { return; } if (n > 5) { n = 0; } self.setState({ zp: n, zfrom: zp, zn: zn + 1 }); };
+// A page turn lasts 1s. While it runs, the pages behind the turning leaf stay as
+// they were; afterwards the leaf is removed so nothing is left stacked on top.
+var zgo = function (n) { if (n < 0 || (self.state || {}).zflip) { return; } if (n > 5) { n = 0; } if (self._zt) { clearTimeout(self._zt); } self.setState({ zp: n, zfrom: zp, zn: zn + 1, zflip: true }); self._zt = setTimeout(function () { self._zt = null; self.setState({ zflip: false }); }, 1000); };
 var zd = zpages[zp];
 var zo = zpages[zfrom];
 var book = zp < 5;
-var flip = book && zfrom < 5 && Math.abs(zp - zfrom) === 1;
+var flip = !!s.zflip && book && zfrom < 5 && Math.abs(zp - zfrom) === 1;
 var fwd = zp > zfrom;
 var vis = function (x) { return x ? 'visible' : 'hidden'; };
 var lfSrc = flip ? (fwd ? zo[1] : zo[0]) : null;
 var lbSrc = flip ? (fwd ? zd[0] : zd[1]) : null;
-var oldSrc = flip ? (fwd ? zo[0] : zo[1]) : null;
+var oldSrc = null;
+var stL = flip ? (fwd ? zo[0] : zd[0]) : zd[0];
+var stR = flip ? (fwd ? zd[1] : zo[1]) : zd[1];
 var posters = [["Pottery", "/media/5a5d4b067f67c39426f98ccf1ac79c02.jpg"], ["Khayamiya", "/media/c964952f1c83a817815eac5b51450551.jpg"], ["Weaving", "/media/64ac0159b43371271b7a753c2f4025aa.jpg"], ["Street Food", "/media/46a6956e3166541b1feebcb403455cd9.jpg"], ["Jewellery", "/media/a1a2e02ac0e63dcd2266725625db54b0.jpg"], ["Basketry", "/media/44d5872a9d560b3673db762d3f776d77.jpg"], ["Woodwork", "/media/7cc797ae6dd9f575df73ca600d12e20f.jpg"], ["Tahteeb", "/media/097a9722ba2ace48b922ca44edd46106.jpg"], ["Mehen", "/media/4a7b4c07e2b076187d1d3ae56352aa04.jpg"], ["Kites Making", "/media/0f107dd3e7519e969a754fcc70c8a6cb.jpg"], ["Drums", "/media/0c64ca2cb20b4db8272bf23ceb883867.jpg"], ["Papyrus Making", "/media/0394729c655615ec1453e1f5d3983482.jpg"], ["Shadow Play", "/media/9b091e8b587afa035617d56c4be00285.jpg"], ["Aragoz", "/media/395fdd7e359871c878a716400df8a2ef.jpg"], ["Sunduq el-Dunya", "/media/549b074053bbc9567846babc97c4f4a8.jpg"], ["Street Games", "/media/984f86ee6c8ee9450c4af6c116f4d787.jpg"]];
 var steps = [
 ['Pencil', 'The statue drawn in line first, with the rays of the hall ruled behind it.', '/media/12af01968340b313a962a2a2e126cc4d.jpg', 'Pencil drawing of the colossus on white paper'],
@@ -53,7 +57,7 @@ posters: posters.map(function (x, i) { var sel = i === pi; return { name: x[0], 
 posterSrc: posters[pi][1], posterName: posters[pi][0], posterAlt: 'Poster: ' + posters[pi][0] + ', with Arabic and English text and a watercolour illustration',
 steps: steps.map(function (x, i) { var sel = i === si; return { num: String(i + 1), name: x[0], pressed: sel ? 'true' : 'false', bg: sel ? '#12393b' : 'transparent', fg: sel ? '#f7f3ea' : '#12393b', pick: function () { self.setState({ step: i }); } }; }),
 bookDisplay: book ? 'block' : 'none', sheetDisplay: book ? 'none' : 'block',
-sL: zd[0] || P.c, sLalt: zd[4], sLvis: vis(zd[0]), sR: zd[1] || P.c, sRalt: zd[5], sRvis: vis(zd[1]),
+sL: stL || P.c, sLalt: zd[4], sLvis: vis(stL), sR: stR || P.c, sRalt: zd[5], sRvis: vis(stR),
 leafDisplay: flip ? 'block' : 'none', leafLeft: fwd ? '50%' : '0', leafOrigin: fwd ? 'left center' : 'right center',
 leafAnim: flip ? ((fwd ? 'zfa' : 'zfb') + (zn % 2)) : 'none', oldAnim: flip ? ('zold' + (zn % 2)) : 'none',
 lf: lfSrc || P.c, lfVis: vis(lfSrc), lb: lbSrc || P.c, lbVis: vis(lbSrc),
@@ -64,7 +68,7 @@ treeDisplay: zp === 2 ? 'block' : 'none',
 zPrevOp: zp === 0 ? '0.35' : '1',
 zNextLabel: zp === 4 ? 'Flip it over' : (zp === 5 ? 'Start again' : 'Next page'),
 zNext: function () { zgo(zp + 1); }, zPrev: function () { zgo(zp - 1); },
-zTapR: function () { if (zp !== 2) { zgo(zp + 1); } }, zTapL: function () { if (zp === 4) { zgo(5); } else if (zp !== 2) { zgo(zp - 1); } },
+zTapR: function () { zgo(zp + 1); }, zTapL: function () { if (zp === 4) { zgo(5); } else { zgo(zp - 1); } },
 zTouchStart: function (e) { try { self._zx = e.changedTouches[0].clientX; } catch (err) { self._zx = null; } },
 zTouchEnd: function (e) { try { var dx = e.changedTouches[0].clientX - self._zx; if (self._zx !== null && Math.abs(dx) > 50) { zgo(dx < 0 ? zp + 1 : zp - 1); } } catch (err) {} },
 circles: spots.map(function (sp, i) { var ic = stamps[i]; var on = ic >= 0; var show = on ? icons[ic] : icons[0]; return { left: (sp[0] - 6.3) + '%', top: (sp[1] - 8.85) + '%', src: show[0], rot: sp[2] + 'deg', hintDisplay: on ? 'none' : 'flex', iconDisplay: on ? 'block' : 'none', anim: on ? 'zthump' : 'none', pressed: on ? 'true' : 'false', label: on ? ('Stamp ' + (i + 1) + ': ' + show[1] + '. Tap to remove.') : ('Circle ' + (i + 1) + ': tap to stamp'), pick: function () { var next = stamps.slice(); if (on) { next[i] = -1; } else { var used = {}; next.forEach(function (v) { if (v >= 0) { used[v] = 1; } }); var k = 0; while (used[k]) { k++; } next[i] = k % icons.length; } self.setState({ stamps: next, zfrom: zp }); } }; }),
