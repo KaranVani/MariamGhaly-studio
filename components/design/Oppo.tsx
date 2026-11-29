@@ -257,9 +257,9 @@ export default function OppoPage() {
 </div>
 </section>
 
-<Link href="/work/kia-ev-launch-reveal" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #232842" }}>
+<Link href="/work/youtube-creator-collective" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #232842" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#a9aec0" }}>Next project</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>KIA EV Launch</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>YouTube Creator Collective</p>
 </Link>
 
 </div>

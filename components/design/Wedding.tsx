@@ -122,9 +122,9 @@ export default function WeddingPage() {
 </div>
 </section>
 
-<Link href="/work/youtube-creator-collective" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9d1bd" }}>
+<Link href="/work/50-years-of-yousra" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #c9d1bd" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#56624f" }}>Next project</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>YouTube Creator Collective</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>50 Years of Yousra</p>
 </Link>
 
 {v.lbOpen ? (<>

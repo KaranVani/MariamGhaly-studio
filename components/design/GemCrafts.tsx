@@ -165,9 +165,9 @@ export default function GemCraftsPage() {
 </div>
 </section>
 
-<Link href="/work/grand-egyptian-museum" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #cfd8d2" }}>
-<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#4d6062" }}>Back to</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Grand Egyptian Museum</p>
+<Link href="/work/madaar-signing-ceremony" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #cfd8d2" }}>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#4d6062" }}>Next project</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Madaar Signing Ceremony</p>
 </Link>
 
 {v.lbOpen ? (<>

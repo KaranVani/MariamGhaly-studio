@@ -123,7 +123,7 @@ export default function BarcelonaPage() {
 
 <Link href="/work/libyan-aviation-experience-museum" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #d3cbbf" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Next project</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Libya takes off</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Libyan Aviation Experience Museum</p>
 </Link>
 
 {v.lbOpen ? (<>

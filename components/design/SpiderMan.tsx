@@ -203,9 +203,9 @@ Artistic direction</span>
 <p style={{ margin: "0", fontSize: "0.875rem", color: "#a9adba" }}>Invitations, tickets, lanyards, wristbands, stickers and the filter lens itself: each one a small design moment.</p>
 </section>
 
-<Link href="/work/50-years-of-yousra" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #262b3a" }}>
+<Link href="/work/kia-ev-launch-reveal" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #262b3a" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#a9adba" }}>Next project</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>50 Years of Yousra</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>KIA EV Launch</p>
 </Link>
 
 </div>

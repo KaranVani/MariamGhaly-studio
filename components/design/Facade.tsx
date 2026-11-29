@@ -132,6 +132,11 @@ export default function FacadePage() {
 <div style={{ maxWidth: "520px" }}><video src="/media/6db2915a52909c4d6b8724b3a06b9933.mp4" aria-label="A white paper surface built from repeated units, flexing as it is moved" autoPlay={true} muted={true} loop={true} controls={true} playsInline={true} preload="metadata" style={{ display: "block", width: "100%", aspectRatio: "1 / 1", objectFit: "cover", background: "#000" }}></video></div>
 </section>
 
+<Link href="/work/spider-man-brand-new-day-premiere" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #3a332a" }}>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b0a48f" }}>Next project</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Spider-Man: Brand New Day</p>
+</Link>
+
 <Link href="/gallery" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #3a332a" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b0a48f" }}>More personal work</p>
 <p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>The Gallery</p>

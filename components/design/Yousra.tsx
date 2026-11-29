@@ -53,7 +53,7 @@ Human-centred journey</span>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", paddingTop: "8px" }}>
 <span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px solid #5c4762" }}><img src="/media/logos/instagram.png" alt="Instagram" style={{ height: "33px", width: "auto", maxWidth: "120px", objectFit: "contain", filter: "brightness(0) invert(1)" }} /></span>
 <span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px dashed #5c4762", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b9aebb" }}>[Meta logo]</span>
-<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px dashed #5c4762", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#b9aebb" }}>[El Gouna Film Festival logo]</span>
+<span style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: "150px", height: "64px", padding: "0 20px", border: "1px solid #5c4762" }}><img src="/media/logos/elgouna.png" alt="El Gouna Film Festival" style={{ height: "44px", width: "auto", maxWidth: "120px", objectFit: "contain", filter: "brightness(0) invert(1)" }} /></span>
 </div>
 </div>
 </section>
@@ -174,9 +174,9 @@ Human-centred journey</span>
 </div>
 </section>
 
-<Link href="/work/spider-man-brand-new-day-premiere" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #3a2a3e" }}>
+<Link href="/work/grand-egyptian-museum" style={{ display: "block", textDecoration: "none", padding: "clamp(56px, 8vw, 96px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #3a2a3e" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Next project</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>Spider-Man: Brand New Day</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.6rem, 7vw, 6rem)", lineHeight: "1" }}>Grand Egyptian Museum</p>
 </Link>
 
 </div>

@@ -99,9 +99,9 @@ export default function LibyaPage() {
 
 <section style={{ padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)" }}><blockquote style={{ margin: "0", maxWidth: "980px" }}><p style={{ margin: "0", fontFamily: "var(--font-unbounded), 'Arial Black', sans-serif", fontWeight: "600", letterSpacing: "-0.03em", textTransform: "uppercase", fontSize: "clamp(1.7rem, 3.8vw, 3.1rem)", lineHeight: "1.15" }}>&ldquo;This is not just a museum. It is Libya&#39;s re-entry into the sky.&rdquo;</p><footer style={{ marginTop: "20px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#a3a3a3" }}>Closing line of the proposal</footer></blockquote></section>
 
-<Link href="/" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #2c2c2c" }}>
-<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#a3a3a3" }}>Back to</p>
-<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>All projects</p>
+<Link href="/work/environmentally-active-facade" style={{ display: "block", textDecoration: "none", padding: "clamp(48px, 7vw, 88px) clamp(20px, 4vw, 56px)", borderTop: "1px solid #2c2c2c" }}>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#a3a3a3" }}>Next project</p>
+<p style={{ margin: "16px 0 0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 6vw, 5rem)", lineHeight: "1" }}>Environmentally Active Façade</p>
 </Link>
 
 </div>
