@@ -25,8 +25,12 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1
 .track{height:3px;background:#ffffff22;border-radius:3px;overflow:hidden}
 #bar{height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--rose));transition:width .2s}
 #pct{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
-#enter{margin-top:20px;min-height:48px;padding:0 28px;border:1px solid #ffffff55;border-radius:999px;background:#ffffff10;color:var(--ink);font:500 16px Jost,sans-serif;cursor:pointer}
-#enter:hover,#enter:focus-visible{background:#ffffff22;outline:2px solid var(--acc);outline-offset:2px}
+#enter{margin-top:24px;min-height:64px;padding:0 44px;border:0;border-radius:999px;background:linear-gradient(90deg,var(--acc),var(--rose));color:#fff;font:500 20px Jost,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 12px 30px -10px #ff5a8aaa;transition:transform .25s cubic-bezier(.2,.9,.3,1.35),box-shadow .25s}
+#enter:not(:disabled){animation:enterPulse 2.4s ease-in-out infinite}
+#enter:hover,#enter:focus-visible{transform:translateY(-2px) scale(1.04);box-shadow:0 16px 36px -10px #ff5a8acc;outline:2px solid #fff;outline-offset:3px;animation:none}
+#enter:active{transform:scale(.96)}
+@keyframes enterPulse{0%,100%{box-shadow:0 12px 30px -10px #ff5a8aaa,0 0 0 0 #ff5a8a66}50%{box-shadow:0 12px 30px -10px #ff5a8aaa,0 0 0 14px #ff5a8a00}}
+@media (prefers-reduced-motion:reduce){#enter:not(:disabled){animation:none}}
 #enter:disabled{opacity:.4;cursor:wait}
 .keys{margin-top:18px;font-size:13px;color:var(--mute)}
 #hud[hidden]{display:none}

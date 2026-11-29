@@ -21,6 +21,15 @@ export default function YousraPage() {
 </nav>
 </header>
 
+<section style={{ padding: "clamp(24px, 4vw, 48px) clamp(20px, 4vw, 56px) clamp(40px, 6vw, 80px)", background: "#1c1220", display: "flex", flexDirection: "column", gap: "32px" }}>
+<div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "760px" }}>
+<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>50 Years of Yousra · Interactive</p>
+<h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 5vw, 4rem)", lineHeight: "1" }}>Walk the museum yourself</h2>
+<p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>A 3D walkthrough in the browser. On a computer, move with W A S D or the arrow keys and look around with the mouse. On a phone, drag on the left to walk and on the right to look. The buttons along the bottom jump to each zone.</p>
+</div>
+<iframe src="/yousra-museum/index.html" title="50 Years of Yousra: 3D walkthrough of the museum" allow="fullscreen; autoplay" allowFullScreen style={{ display: "block", width: "100%", aspectRatio: "16 / 9", maxHeight: "82vh", border: "0", background: "#000" }} />
+</section>
+
 <section id="top" style={{ padding: "clamp(48px, 9vw, 120px) clamp(20px, 4vw, 56px) 48px", display: "flex", flexDirection: "column", gap: "28px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>01 · Pop-up Museum · Exhibition Design</p>
 <img decoding="async" data-logo="1" src="/media/30c2dacb555e1c65c0a57f0e2a994040.png" alt="Instagram" style={{ alignSelf: "flex-start", height: "76px", width: "auto", maxWidth: "100%", filter: "brightness(0) invert(1)" }} />
@@ -60,10 +69,10 @@ Human-centred journey</span>
 <section style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", background: "#1c1220", display: "flex", flexWrap: "wrap", gap: "48px 64px", alignItems: "center" }}>
 <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "20px" }}>
 <div role="group" aria-label="Choose a stage of the plan" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-<button type="button" onClick={v.setSketch} aria-pressed={v.pressed0} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg0, color: v.fg0, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>1 · Sketch</button>
-<button type="button" onClick={v.setRoute} aria-pressed={v.pressed1} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg1, color: v.fg1, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>2 · Route</button>
-<button type="button" onClick={v.setPlan} aria-pressed={v.pressed2} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg2, color: v.fg2, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>3 · Zoning</button>
-<button type="button" onClick={v.setModel} aria-pressed={v.pressed3} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg3, color: v.fg3, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>4 · 3D model</button>
+<button className="btn-anim" type="button" onClick={v.setSketch} aria-pressed={v.pressed0} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg0, color: v.fg0, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>1 · Sketch</button>
+<button className="btn-anim" type="button" onClick={v.setRoute} aria-pressed={v.pressed1} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg1, color: v.fg1, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>2 · Route</button>
+<button className="btn-anim" type="button" onClick={v.setPlan} aria-pressed={v.pressed2} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg2, color: v.fg2, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>3 · Zoning</button>
+<button className="btn-anim" type="button" onClick={v.setModel} aria-pressed={v.pressed3} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #f3ede6", background: v.bg3, color: v.fg3, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>4 · 3D model</button>
 </div>
 <div style={{ position: "relative", width: "100%", aspectRatio: "1 / 1", background: "#0b070c", overflow: "hidden" }}>
 <img decoding="async" src="/media/7548f10518a5fe8b25da2482f916396b.jpg" alt="Hand-drawn zoning sketch of the exhibition, a rounded frame around a central circle" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "contain", opacity: v.op0, transition: "opacity 0.8s ease" }} />
@@ -148,14 +157,6 @@ Human-centred journey</span>
 </div>
 </section>
 
-<section style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", background: "#1c1220", display: "flex", flexDirection: "column", gap: "32px" }}>
-<div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "760px" }}>
-<p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Interactive</p>
-<h2 style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "clamp(2.2rem, 5vw, 4rem)", lineHeight: "1" }}>Walk the museum yourself</h2>
-<p style={{ margin: "0", fontSize: "1.125rem", color: "#e0d6dc" }}>A 3D walkthrough in the browser. On a computer, move with W A S D or the arrow keys and look around with the mouse. On a phone, drag on the left to walk and on the right to look. The buttons along the bottom jump to each zone.</p>
-</div>
-<iframe src="/yousra-museum/index.html" title="50 Years of Yousra: 3D walkthrough of the museum" loading="lazy" allow="fullscreen; autoplay" allowFullScreen style={{ display: "block", width: "100%", aspectRatio: "16 / 8", border: "0", background: "#000" }} />
-</section>
 
 <section style={{ padding: "clamp(56px, 8vw, 112px) clamp(20px, 4vw, 56px)", display: "flex", flexDirection: "column", gap: "40px" }}>
 <div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "760px" }}>

@@ -70,7 +70,7 @@ export default function JapaneseGardenPage() {
 <div style={{ flex: "2 1 340px", minWidth: "0", display: "flex", flexDirection: "column", gap: "24px" }}>
 <div role="group" aria-label="Choose a garden" style={{ display: "flex", flexDirection: "column" }}>
 {(v.zones || []).map((z: any, i_z: number) => (<Fragment key={i_z}>
-<button type="button" onClick={z.pick} aria-pressed={z.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "56px", padding: "10px 14px", border: "0", borderTop: "1px solid #cfd2c0", background: z.bg, color: z.fg, font: "500 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-shippori-mincho), Georgia, serif", fontSize: "1.25rem", minWidth: "28px" }}>{z.num}</span><span>{z.name}</span></button>
+<button className="btn-anim" type="button" onClick={z.pick} aria-pressed={z.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "56px", padding: "10px 14px", border: "0", borderTop: "1px solid #cfd2c0", background: z.bg, color: z.fg, font: "500 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-shippori-mincho), Georgia, serif", fontSize: "1.25rem", minWidth: "28px" }}>{z.num}</span><span>{z.name}</span></button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "1.125rem" }}>{v.zoneNote}</p>

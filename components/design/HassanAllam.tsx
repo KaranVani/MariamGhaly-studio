@@ -66,7 +66,7 @@ export default function HassanAllamPage() {
 </div>
 <div role="group" aria-label="Show renders or photographs" style={{ display: "inline-flex", border: "1px solid #23211d", borderRadius: "999px", padding: "4px", alignSelf: "flex-start" }}>
 {(v.modes || []).map((md: any, i_md: number) => (<Fragment key={i_md}>
-<button type="button" onClick={md.pick} aria-pressed={md.pressed} style={{ minHeight: "44px", padding: "0 26px", border: "0", borderRadius: "999px", background: md.bg, color: md.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>{md.label}</button>
+<button className="btn-anim" type="button" onClick={md.pick} aria-pressed={md.pressed} style={{ minHeight: "44px", padding: "0 26px", border: "0", borderRadius: "999px", background: md.bg, color: md.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>{md.label}</button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6b665d" }}>{v.modeNote}</p>

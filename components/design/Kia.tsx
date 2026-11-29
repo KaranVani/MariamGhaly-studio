@@ -80,7 +80,7 @@ export default function KiaPage() {
 </div>
 <div role="img" aria-label="Sequence showing a blue electric SUV dissolving, slice by slice, into a glowing layered sculpture of the same car" className="carsprite" style={{ width: "100%", aspectRatio: "16 / 9", backgroundColor: "#000", backgroundPosition: v.pos }}></div>
 <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px" }}>
-<button type="button" onClick={v.togglePlay} aria-pressed={v.playPressed} style={{ minHeight: "48px", minWidth: "110px", padding: "0 22px", borderRadius: "999px", border: "1px solid #7cc4ff", background: "transparent", color: "#7cc4ff", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>{v.playLabel}</button>
+<button className="btn-anim" type="button" onClick={v.togglePlay} aria-pressed={v.playPressed} style={{ minHeight: "48px", minWidth: "110px", padding: "0 22px", borderRadius: "999px", border: "1px solid #7cc4ff", background: "transparent", color: "#7cc4ff", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", cursor: "pointer" }}>{v.playLabel}</button>
 <label htmlFor="scrub" style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#9aa7b6" }}>Car</label>
 <input id="scrub" type="range" min="0" max="63" step="1" value={v.frame} onChange={v.scrub} onInput={v.scrub} aria-label="Transformation from car to layered sculpture" style={{ flex: "1 1 240px", height: "44px", accentColor: "#7cc4ff" }} />
 <span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#9aa7b6" }}>Sculpture</span>

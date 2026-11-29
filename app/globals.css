@@ -64,6 +64,64 @@ html.lenis body {
   }
 }
 
+/* Buttons and pill links (class added in components/design). They lift and
+   tint on hover, press down on click, and pop when they become selected.
+   Tints use an inset shadow so they work over any inline background colour. */
+.btn-anim {
+  position: relative;
+  transition:
+    transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.35),
+    box-shadow 0.28s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+.btn-anim:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 10px 20px -10px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 999px rgba(128, 128, 128, 0.12);
+}
+.btn-anim:active {
+  transform: translateY(0) scale(0.95);
+  box-shadow: inset 0 0 0 999px rgba(128, 128, 128, 0.22);
+  transition-duration: 0.08s;
+}
+.btn-anim[aria-pressed="true"] {
+  animation: btn-pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+}
+@keyframes btn-pop {
+  0% { transform: scale(0.94); }
+  60% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+/* Call-to-action links get a light sweep across them on hover. */
+a.btn-anim {
+  overflow: hidden;
+}
+a.btn-anim::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-110%);
+  pointer-events: none;
+}
+a.btn-anim:hover::after {
+  transform: translateX(110%);
+  transition: transform 0.7s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-anim,
+  .btn-anim:hover,
+  .btn-anim:active {
+    transform: none;
+    animation: none;
+  }
+  a.btn-anim::after {
+    display: none;
+  }
+}
+
 /* Fixed home button with the M mark (components/HomeMark.tsx). Each page header
    keeps an empty .home-mark-space where the mark sits at the top of the page. */
 .home-mark {

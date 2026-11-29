@@ -56,7 +56,7 @@ export default function GemCraftsPage() {
 <div style={{ flex: "1 1 320px", minWidth: "0", maxWidth: "520px" }}><img decoding="async" src={v.posterSrc} alt={v.posterAlt} style={{ width: "100%", aspectRatio: "1414 / 2000", objectFit: "contain", background: "#ffffff" }} /><p aria-live="polite" style={{ margin: "12px 0 0", fontFamily: "var(--font-marcellus), Georgia, serif", fontWeight: "400", letterSpacing: "0.01em", fontSize: "1.5rem" }}>{v.posterName}</p></div>
 <div role="group" aria-label="Choose a poster" style={{ flex: "1 1 320px", minWidth: "0", display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(92px, 1fr))", gap: "10px" }}>
 {(v.posters || []).map((po: any, i_po: number) => (<Fragment key={i_po}>
-<button type="button" onClick={po.pick} aria-pressed={po.pressed} aria-label={po.name} style={{ padding: "0", border: `3px solid ${po.ring}`, background: "#ffffff", cursor: "pointer", minHeight: "44px" }}><img decoding="async" src={po.src} alt="" style={{ width: "100%", aspectRatio: "1414 / 2000", objectFit: "cover" }} /></button>
+<button className="btn-anim" type="button" onClick={po.pick} aria-pressed={po.pressed} aria-label={po.name} style={{ padding: "0", border: `3px solid ${po.ring}`, background: "#ffffff", cursor: "pointer", minHeight: "44px" }}><img decoding="async" src={po.src} alt="" style={{ width: "100%", aspectRatio: "1414 / 2000", objectFit: "cover" }} /></button>
 </Fragment>))}
 </div>
 </div>
@@ -100,7 +100,7 @@ export default function GemCraftsPage() {
 <div aria-hidden="true" style={{ position: "absolute", left: "50%", top: "0", width: "14px", height: "100%", marginLeft: "-7px", background: "linear-gradient(90deg, rgba(18,57,59,0), rgba(18,57,59,0.16), rgba(18,57,59,0))", pointerEvents: "none", display: v.spineDisplay }}></div>
 <div className="zfadein" role="group" aria-label="Stamp circles on the tree" style={{ display: v.treeDisplay }}>
 {(v.circles || []).map((ci: any, i_ci: number) => (<Fragment key={i_ci}>
-<button type="button" onClick={ci.pick} aria-pressed={ci.pressed} aria-label={ci.label} style={{ position: "absolute", left: ci.left, top: ci.top, width: "12.6%", aspectRatio: "1 / 1", padding: "0", border: "0", borderRadius: "50%", background: "transparent", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="zhint" aria-hidden="true" style={{ position: "absolute", left: "6%", top: "6%", width: "88%", height: "88%", boxSizing: "border-box", border: "2px dashed #b3262f", borderRadius: "50%", display: ci.hintDisplay, alignItems: "center", justifyContent: "center", color: "#b3262f", font: "700 clamp(0.5rem, 1.25vw, 0.78rem) var(--font-inter), system-ui, sans-serif", letterSpacing: "0.08em", textTransform: "uppercase" }}>Stamp</span><span className="zanim" style={{ display: ci.iconDisplay, width: "82%", height: "82%", animation: `${ci.anim} 0.35s ease-out both` }}><img decoding="async" src={ci.src} alt="" style={{ width: "100%", height: "100%", objectFit: "contain", transform: `rotate(${ci.rot})` }} /></span></button>
+<button className="btn-anim" type="button" onClick={ci.pick} aria-pressed={ci.pressed} aria-label={ci.label} style={{ position: "absolute", left: ci.left, top: ci.top, width: "12.6%", aspectRatio: "1 / 1", padding: "0", border: "0", borderRadius: "50%", background: "transparent", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="zhint" aria-hidden="true" style={{ position: "absolute", left: "6%", top: "6%", width: "88%", height: "88%", boxSizing: "border-box", border: "2px dashed #b3262f", borderRadius: "50%", display: ci.hintDisplay, alignItems: "center", justifyContent: "center", color: "#b3262f", font: "700 clamp(0.5rem, 1.25vw, 0.78rem) var(--font-inter), system-ui, sans-serif", letterSpacing: "0.08em", textTransform: "uppercase" }}>Stamp</span><span className="zanim" style={{ display: ci.iconDisplay, width: "82%", height: "82%", animation: `${ci.anim} 0.35s ease-out both` }}><img decoding="async" src={ci.src} alt="" style={{ width: "100%", height: "100%", objectFit: "contain", transform: `rotate(${ci.rot})` }} /></span></button>
 </Fragment>))}
 </div>
 </div>
@@ -112,8 +112,8 @@ export default function GemCraftsPage() {
 </div>
 <p aria-live="polite" style={{ margin: "0", textAlign: "center", fontSize: "1.0625rem" }}><strong>{v.zLabel}</strong> · {v.zHint}</p>
 <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px" }}>
-<button type="button" onClick={v.zPrev} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #12393b", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: "transparent", color: "#12393b", opacity: v.zPrevOp }}>Back</button>
-<button type="button" onClick={v.zNext} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #12393b", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: "#12393b", color: "#f7f3ea" }}>{v.zNextLabel}</button>
+<button className="btn-anim" type="button" onClick={v.zPrev} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #12393b", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: "transparent", color: "#12393b", opacity: v.zPrevOp }}>Back</button>
+<button className="btn-anim" type="button" onClick={v.zNext} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #12393b", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: "#12393b", color: "#f7f3ea" }}>{v.zNextLabel}</button>
 </div>
 </div>
 </section>
@@ -128,7 +128,7 @@ export default function GemCraftsPage() {
 <div style={{ flex: "1 1 260px", maxWidth: "380px", display: "flex", flexDirection: "column", gap: "20px" }}>
 <div role="group" aria-label="Choose a stage" style={{ display: "flex", flexDirection: "column" }}>
 {(v.steps || []).map((sx: any, i_sx: number) => (<Fragment key={i_sx}>
-<button type="button" onClick={sx.pick} aria-pressed={sx.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "52px", padding: "10px 14px", border: "0", borderTop: "1px solid #cfd8d2", background: sx.bg, color: sx.fg, font: "500 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-marcellus), Georgia, serif", minWidth: "24px" }}>{sx.num}</span><span>{sx.name}</span></button>
+<button className="btn-anim" type="button" onClick={sx.pick} aria-pressed={sx.pressed} style={{ display: "flex", alignItems: "center", gap: "18px", width: "100%", minHeight: "52px", padding: "10px 14px", border: "0", borderTop: "1px solid #cfd8d2", background: sx.bg, color: sx.fg, font: "500 1.0625rem var(--font-inter), system-ui, sans-serif", textAlign: "left", cursor: "pointer" }}><span style={{ fontFamily: "var(--font-marcellus), Georgia, serif", minWidth: "24px" }}>{sx.num}</span><span>{sx.name}</span></button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", fontSize: "1.125rem" }}>{v.stepNote}</p>
@@ -137,7 +137,7 @@ export default function GemCraftsPage() {
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
 {(v.scenes || []).map((sn: any, i_sn: number) => (<Fragment key={i_sn}>
-<button type="button" onClick={sn.open} aria-label={sn.label} style={{ border: "0", background: "none", padding: "0", margin: "0", cursor: "zoom-in", textAlign: "left", font: "inherit", color: "inherit", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src={sn.src} alt={sn.alt} style={{ width: "100%", aspectRatio: "5 / 2", objectFit: "cover" }} /><span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>{sn.cap} · tap to enlarge</span></button>
+<button className="btn-anim" type="button" onClick={sn.open} aria-label={sn.label} style={{ border: "0", background: "none", padding: "0", margin: "0", cursor: "zoom-in", textAlign: "left", font: "inherit", color: "inherit", display: "flex", flexDirection: "column", gap: "10px" }}><img decoding="async" src={sn.src} alt={sn.alt} style={{ width: "100%", aspectRatio: "5 / 2", objectFit: "cover" }} /><span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#4d6062" }}>{sn.cap} · tap to enlarge</span></button>
 </Fragment>))}
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 300px))", gap: "16px" }}>
@@ -172,11 +172,11 @@ export default function GemCraftsPage() {
 
 {v.lbOpen ? (<>
 <div role="dialog" aria-modal="true" aria-label="Stage scenes, enlarged" tabIndex={0} onKeyDown={v.lbKey} style={{ position: "fixed", left: "0", top: "0", width: "100vw", height: "100vh", zIndex: "1000", background: "rgba(12, 14, 14, 0.94)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "18px", padding: "24px", boxSizing: "border-box" }}>
-<button type="button" onClick={v.lbClose} style={{ position: "absolute", top: "20px", right: "20px", minHeight: "48px", padding: "0 20px", borderRadius: "999px", border: "1px solid #ffffff", background: "transparent", color: "#ffffff", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>Close · Esc</button>
+<button className="btn-anim" type="button" onClick={v.lbClose} style={{ position: "absolute", top: "20px", right: "20px", minHeight: "48px", padding: "0 20px", borderRadius: "999px", border: "1px solid #ffffff", background: "transparent", color: "#ffffff", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>Close · Esc</button>
 <img decoding="async" src={v.lbSrc} alt={v.lbAlt} style={{ maxWidth: "min(92vw, 1700px)", maxHeight: "74vh", objectFit: "contain", boxShadow: "0 30px 60px rgba(0,0,0,.6)" }} />
 <p aria-live="polite" style={{ margin: "0", color: "#ffffff", fontSize: "0.8rem", letterSpacing: "0.16em", textTransform: "uppercase" }}>{v.lbCap}</p>
-<button type="button" onClick={v.lbPrev} aria-label="Previous scene" style={{ position: "absolute", top: "50%", transform: "translateY(-50%)", width: "56px", height: "56px", borderRadius: "50%", border: "1px solid #ffffff", background: "rgba(0,0,0,.55)", color: "#ffffff", fontSize: "1.5rem", cursor: "pointer", left: "20px" }}>&larr;</button>
-<button type="button" onClick={v.lbNext} aria-label="Next scene" style={{ position: "absolute", top: "50%", transform: "translateY(-50%)", width: "56px", height: "56px", borderRadius: "50%", border: "1px solid #ffffff", background: "rgba(0,0,0,.55)", color: "#ffffff", fontSize: "1.5rem", cursor: "pointer", right: "20px" }}>&rarr;</button>
+<button className="btn-anim" type="button" onClick={v.lbPrev} aria-label="Previous scene" style={{ position: "absolute", top: "50%", transform: "translateY(-50%)", width: "56px", height: "56px", borderRadius: "50%", border: "1px solid #ffffff", background: "rgba(0,0,0,.55)", color: "#ffffff", fontSize: "1.5rem", cursor: "pointer", left: "20px" }}>&larr;</button>
+<button className="btn-anim" type="button" onClick={v.lbNext} aria-label="Next scene" style={{ position: "absolute", top: "50%", transform: "translateY(-50%)", width: "56px", height: "56px", borderRadius: "50%", border: "1px solid #ffffff", background: "rgba(0,0,0,.55)", color: "#ffffff", fontSize: "1.5rem", cursor: "pointer", right: "20px" }}>&rarr;</button>
 </div>
 </>) : null}
 </div>

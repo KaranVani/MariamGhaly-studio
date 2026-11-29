@@ -59,7 +59,7 @@ export default function GemTimeMachinePage() {
 <div style={{ display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "stretch" }}>
 <div style={{ flex: "2 1 360px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "20px" }}>
 <p style={{ margin: "0", fontFamily: "var(--font-marcellus), Georgia, serif", fontWeight: "400", letterSpacing: "0.01em", fontSize: "clamp(1.6rem, 3vw, 2.4rem)", lineHeight: "1.15" }}>The same question, answered for children: how do you put yourself inside the story?</p>
-<Link href="/work/grand-egyptian-museum/photo-booth" style={{ alignSelf: "flex-start", display: "inline-flex", alignItems: "center", minHeight: "48px", padding: "0 24px", borderRadius: "999px", background: "#ff9a52", color: "#0d1b26", textDecoration: "none", fontSize: "0.8rem", fontWeight: "600", letterSpacing: "0.12em", textTransform: "uppercase" }}>See the photo booth</Link>
+<Link className="btn-anim" href="/work/grand-egyptian-museum/photo-booth" style={{ alignSelf: "flex-start", display: "inline-flex", alignItems: "center", minHeight: "48px", padding: "0 24px", borderRadius: "999px", background: "#ff9a52", color: "#0d1b26", textDecoration: "none", fontSize: "0.8rem", fontWeight: "600", letterSpacing: "0.12em", textTransform: "uppercase" }}>See the photo booth</Link>
 </div>
 </div>
 <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>

@@ -67,7 +67,7 @@ export default function ArkasPage() {
 </div>
 <div role="group" aria-label="Choose a company" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.tabs || []).map((tb: any, i_tb: number) => (<Fragment key={i_tb}>
-<button type="button" onClick={tb.pick} aria-pressed={tb.pressed} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #0d2340", background: tb.bg, color: tb.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{tb.label}</button>
+<button className="btn-anim" type="button" onClick={tb.pick} aria-pressed={tb.pressed} style={{ minHeight: "48px", padding: "0 22px", borderRadius: "999px", border: "1px solid #0d2340", background: tb.bg, color: tb.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{tb.label}</button>
 </Fragment>))}
 </div>
 <p aria-live="polite" style={{ margin: "0", maxWidth: "760px", fontSize: "1.25rem" }}>{v.note}</p>

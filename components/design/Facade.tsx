@@ -92,7 +92,7 @@ export default function FacadePage() {
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b0a48f" }}>Sunlight on the sensor</p>
 <div role="group" aria-label="Set the sunlight" style={{ display: "flex", gap: "8px" }}>
 {(v.suns || []).map((sn: any, i_sn: number) => (<Fragment key={i_sn}>
-<button type="button" onClick={sn.pick} aria-pressed={sn.pressed} style={{ flex: "1", minHeight: "56px", border: "1px solid #f2a93b", background: sn.bg, color: sn.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{sn.label}</button>
+<button className="btn-anim" type="button" onClick={sn.pick} aria-pressed={sn.pressed} style={{ flex: "1", minHeight: "56px", border: "1px solid #f2a93b", background: sn.bg, color: sn.fg, font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer" }}>{sn.label}</button>
 </Fragment>))}
 </div>
 <div role="img" aria-label={v.sunAria} style={{ height: "10px", background: "#2a251e" }}><div style={{ height: "100%", width: v.sunW, background: "linear-gradient(90deg, #7a5a22, #f2a93b)", transition: "width .5s ease" }}></div></div>

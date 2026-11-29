@@ -34,7 +34,7 @@ export default function InquiryPage() {
 <legend style={{ padding: "0", display: "flex", gap: "14px", alignItems: "baseline" }}><span style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>01</span><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.6rem" }}>What are you planning?</span></legend>
 <div role="group" aria-label="Kind of project" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.kinds || []).map((k: any, i_k: number) => (<Fragment key={i_k}>
-<button type="button" onClick={k.pick} aria-pressed={k.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: k.bg, color: k.fg }}>{k.label}</button>
+<button className="btn-anim" type="button" onClick={k.pick} aria-pressed={k.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: k.bg, color: k.fg }}>{k.label}</button>
 </Fragment>))}
 </div>
 </fieldset>
@@ -43,7 +43,7 @@ export default function InquiryPage() {
 <p style={{ margin: "0", color: "#5c574c" }}>Choose as many as apply.</p>
 <div role="group" aria-label="Services needed" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.needs || []).map((nd: any, i_nd: number) => (<Fragment key={i_nd}>
-<button type="button" onClick={nd.pick} aria-pressed={nd.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: nd.bg, color: nd.fg }}>{nd.label}</button>
+<button className="btn-anim" type="button" onClick={nd.pick} aria-pressed={nd.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: nd.bg, color: nd.fg }}>{nd.label}</button>
 </Fragment>))}
 </div>
 </fieldset>
@@ -60,7 +60,7 @@ export default function InquiryPage() {
 <p style={{ margin: "0", color: "#5c574c" }}>Optional. A range is enough to shape the first ideas.</p>
 <div role="group" aria-label="Budget range" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
 {(v.budgets || []).map((bg: any, i_bg: number) => (<Fragment key={i_bg}>
-<button type="button" onClick={bg.pick} aria-pressed={bg.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: bg.bg, color: bg.fg }}>{bg.label}</button>
+<button className="btn-anim" type="button" onClick={bg.pick} aria-pressed={bg.pressed} style={{ minHeight: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid #16150f", font: "600 0.75rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer", background: bg.bg, color: bg.fg }}>{bg.label}</button>
 </Fragment>))}
 </div>
 </fieldset>
@@ -73,13 +73,13 @@ export default function InquiryPage() {
 </div>
 <label style={{ display: "flex", flexDirection: "column", gap: "8px" }}><span style={{ fontSize: "0.8rem", fontWeight: "600" }}>Anything else I should know</span><textarea name="note" data-f="note" rows={4} onChange={v.onField} style={{ width: "100%", boxSizing: "border-box", padding: "12px 14px", border: "1px solid #16150f", borderRadius: "0", background: "#f6f4ee", color: "#16150f", fontSize: "1rem", minHeight: "120px", resize: "vertical" }}></textarea></label>
 </fieldset>
-<div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}><button type="button" onClick={v.build} style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", border: "0", background: "#16150f", color: "#ece9e2" }}>Preview my brief</button><span style={{ color: "#5c574c", fontSize: "0.9rem" }}>Nothing is sent until you press send.</span></div>
+<div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}><button className="btn-anim" type="button" onClick={v.build} style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", border: "0", background: "#16150f", color: "#ece9e2" }}>Preview my brief</button><span style={{ color: "#5c574c", fontSize: "0.9rem" }}>Nothing is sent until you press send.</span></div>
 </div>
 <aside aria-live="polite" style={{ flex: "1 1 320px", minWidth: "0", position: "sticky", top: "24px", background: "#e2ded5", padding: "28px", display: "flex", flexDirection: "column", gap: "18px" }}>
 <p style={{ margin: "0", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c574c" }}>Your brief</p>
 <p style={{ margin: "0", fontFamily: "var(--font-fraunces), Georgia, serif", letterSpacing: "-0.01em", fontWeight: "400", fontSize: "1.6rem", lineHeight: "1.2" }}>{v.briefTitle}</p>
 <pre style={{ margin: "0", whiteSpace: "pre-wrap", font: "inherit", fontSize: "0.95rem" }}>{v.briefText}</pre>
-<a href={v.mailto} style={{ alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", alignSelf: "flex-start", background: "#8a4b2f", color: "#ffffff", display: v.sendDisplay }}>Send by email</a>
+<a className="btn-anim" href={v.mailto} style={{ alignItems: "center", minHeight: "52px", padding: "0 28px", borderRadius: "999px", font: "600 0.8rem var(--font-inter), system-ui, sans-serif", letterSpacing: "0.12em", textTransform: "uppercase", textDecoration: "none", cursor: "pointer", alignSelf: "flex-start", background: "#8a4b2f", color: "#ffffff", display: v.sendDisplay }}>Send by email</a>
 </aside>
 </section>
 
