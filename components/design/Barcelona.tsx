@@ -15,10 +15,11 @@ export default function BarcelonaPage() {
 
 <header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
 <HomeMark />
-<nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
+<nav aria-label="Main" style={{ display: "flex", gap: "28px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
+<Link href="/gallery" style={{ textDecoration: "none", padding: "12px 0" }}>Gallery</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
-<Link href="/contact" style={{ textDecoration: "none", padding: "12px 0" }}>Contact</Link>
+<Link href="/contact" style={{ textDecoration: "none", padding: "12px 0" }}>Inquire</Link>
 </nav>
 </header>
 
@@ -35,6 +36,7 @@ export default function BarcelonaPage() {
 <section style={{ display: "flex", flexWrap: "wrap", gap: "48px 72px", padding: "clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px)" }}>
 <dl style={{ flex: "1 1 300px", margin: "0", display: "flex", flexDirection: "column" }}>
 <div style={{ borderTop: "1px solid #d3cbbf", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Project</dt><dd style={{ margin: "6px 0 0" }}>Graduation thesis, architecture</dd></div>
+<div style={{ borderTop: "1px solid #d3cbbf", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Universities</dt><dd style={{ margin: "14px 0 4px", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "18px" }}><img decoding="async" src="/media/logos/nile-university.png" alt="Nile University" style={{ height: "64px", width: "auto" }} /><img decoding="async" src="/media/logos/etsab.png" alt="ETSAB, Escola Tècnica Superior d&#39;Arquitectura de Barcelona" style={{ height: "30px", width: "auto", maxWidth: "100%" }} /></dd></div>
 <div style={{ borderTop: "1px solid #d3cbbf", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Site</dt><dd style={{ margin: "6px 0 0" }}>Tres Xemeneies power plant, Sant Adri&agrave; de Bes&ograve;s, Barcelona</dd></div>
 <div style={{ borderTop: "1px solid #d3cbbf", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Programme</dt><dd style={{ margin: "6px 0 0" }}>Experiential art museum, workshops, public space</dd></div>
 <div style={{ borderTop: "1px solid #d3cbbf", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#6d665d" }}>Year</dt><dd style={{ margin: "6px 0 0" }}>2024</dd></div>
