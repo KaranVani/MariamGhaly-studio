@@ -2,6 +2,7 @@
 
 import { Fragment, useState } from "react";
 import Link from "next/link";
+import HomeMark from "@/components/HomeMark";
 import { useDesignLogic } from "@/lib/design-logic";
 import Logic from "./home.logic";
 import "./home.css";
@@ -38,8 +39,8 @@ export default function HomePage() {
   return (
     <div className="pg-home" id="top" style={{ background: "#ece9e2", color: "#16150f", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
-<header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "24px clamp(20px, 4vw, 56px)" }}>
-<span className="home-mark-space" aria-hidden="true" />
+<header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "24px clamp(20px, 4vw, 56px)" }}>
+<HomeMark />
 <nav aria-label="Main" style={{ display: "flex", gap: "28px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/gallery" style={{ textDecoration: "none", padding: "12px 0" }}>Gallery</Link>
@@ -81,7 +82,7 @@ export default function HomePage() {
 </div>
 ) : (
 <Link className="tile" href={pj.href} style={{ display: pj.hide ? "none" : "flex", flexDirection: "column", gap: "12px", textDecoration: "none" }}>
-<div style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: "#e2ded5" }}><img decoding="async" src={pj.src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: pj.imgDisplay }} /><span className="tov" aria-hidden="true" style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", background: "rgba(12, 11, 8, 0.66)" }}><img decoding="async" src={pj.logo} alt="" style={{ display: pj.logoDisplay, width: "78%", height: "62%", objectFit: "contain", filter: pj.logoFilter }} /><span style={{ display: pj.wordDisplay, fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.7rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center" }}>{pj.word}</span></span><span style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: pj.soonDisplay, alignItems: "center", justifyContent: "center", fontSize: "0.72rem", letterSpacing: "0.16em", textTransform: "uppercase", color: "#5c574c" }}>Page in progress</span></div>
+<div style={{ position: "relative", aspectRatio: "4 / 3", overflow: "hidden", background: "#e2ded5" }}><img decoding="async" src={pj.src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: pj.imgDisplay }} /><span className="tov" aria-hidden="true" style={{ position: "absolute", left: "0", top: "0", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", background: "rgba(12, 11, 8, 0.66)" }}><img decoding="async" src={pj.logo} alt="" style={{ display: pj.logoDisplay, width: "78%", height: "62%", objectFit: "contain", filter: pj.logoFilter }} /><span style={{ display: pj.wordDisplay, fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", fontSize: "1.7rem", lineHeight: "1.1", color: "#ffffff", textAlign: "center" }}>{pj.word}</span></span></div>
 <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", alignItems: "baseline" }}><span style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontWeight: "300", letterSpacing: "-0.01em", fontSize: "1.5rem", lineHeight: "1.15" }}>{pj.name}</span><span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", color: "#5c574c" }}>{pj.year}</span></div>
 <span style={{ fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "#8a4b2f" }}>{pj.type}</span>
 </Link>

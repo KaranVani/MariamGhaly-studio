@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import HomeMark from "@/components/HomeMark";
 import { useDesignLogic } from "@/lib/design-logic";
 import Logic from "./spider-man.logic";
 import "./spider-man.css";
@@ -11,8 +12,8 @@ export default function SpiderManPage() {
   return (
     <div className="pg-spider-man" style={{ background: "#0a0c12", color: "#f2efe8", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
-<header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<span className="home-mark-space" aria-hidden="true" />
+<header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
+<HomeMark />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>

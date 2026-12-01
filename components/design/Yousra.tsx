@@ -2,6 +2,7 @@
 
 import { Fragment } from "react";
 import Link from "next/link";
+import HomeMark from "@/components/HomeMark";
 import { useDesignLogic } from "@/lib/design-logic";
 import Logic from "./yousra.logic";
 import "./yousra.css";
@@ -12,8 +13,8 @@ export default function YousraPage() {
   return (
     <div className="pg-yousra" style={{ background: "#140d16", color: "#f3ede6", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
-<header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
-<span className="home-mark-space" aria-hidden="true" />
+<header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
+<HomeMark />
 <nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
@@ -52,7 +53,7 @@ Human-centred journey</span>
 <div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Client</dt><dd style={{ margin: "6px 0 0" }}>Instagram / Meta</dd></div>
 <div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Location</dt><dd style={{ margin: "6px 0 0" }}>El Gouna Film Festival, Egypt</dd></div>
 <div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Year</dt><dd style={{ margin: "6px 0 0" }}>2025</dd></div>
-<div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Curators</dt><dd style={{ margin: "6px 0 0" }}>Dr. Sara El Tonsi · Dr. Maher Dawoud</dd></div>
+<div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Curator</dt><dd style={{ margin: "6px 0 0" }}>Dr. Sara El Tonsi</dd></div>
 <div style={{ borderTop: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Exhibition design</dt><dd style={{ margin: "6px 0 0" }}>Mariam Ghaly</dd></div>
 <div style={{ borderTop: "1px solid #3a2a3e", borderBottom: "1px solid #3a2a3e", padding: "16px 0" }}><dt style={{ fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9aebb" }}>Executing architects</dt><dd style={{ margin: "6px 0 0" }}>Mariam Ghaly · Malak El Mokadem</dd></div>
 </dl>

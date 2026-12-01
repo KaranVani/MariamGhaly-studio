@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { projectPages, getProjectPage } from "@/lib/projects";
+import { ogImagePath, pageMetadata } from "@/lib/seo";
 
 type Params = { params: Promise<{ slug: string[] }> };
 
@@ -14,7 +15,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const page = getProjectPage(slug.join("/"));
   if (!page) return {};
-  return { title: page.title, description: page.description };
+  return pageMetadata({
+    title: page.title,
+    description: page.description,
+    path: `/work/${page.slug}`,
+    image: ogImagePath(page.slug),
+    imageAlt: `${page.title}, a project by Mariam Ghaly Studio`,
+  });
 }
 
 export default async function ProjectPage({ params }: Params) {

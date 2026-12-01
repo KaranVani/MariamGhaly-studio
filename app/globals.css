@@ -122,46 +122,93 @@ a.btn-anim:hover::after {
   }
 }
 
-/* Fixed home button with the M mark (components/HomeMark.tsx). Each page header
-   keeps an empty .home-mark-space where the mark sits at the top of the page. */
+/* Sticky page header (each page's <header class="site-header">, driven by
+   components/HeaderController.tsx). Solid: the colour of the section beneath
+   at 85% with a blur, a hairline after 24px of scrolling, hidden while
+   scrolling down. 64px tall, 56px on phones. */
+:root {
+  --header-h: 64px;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  height: var(--header-h);
+  box-sizing: border-box;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  flex-wrap: nowrap !important;
+  color: var(--hdr-fg, inherit);
+  background-color: color-mix(in srgb, var(--hdr-base, transparent) 85%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+.site-header[data-scrolled] {
+  border-bottom-color: color-mix(in srgb, var(--hdr-fg, #16150f) 16%, transparent);
+}
+.site-header[data-hidden] {
+  transform: translateY(-100%);
+}
+.site-header nav {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+.site-header nav a:not(:hover) {
+  color: var(--hdr-fg, inherit) !important;
+}
+/* The M mark, linking home, at the left of every header. It inverts against
+   the header colour, so it reads as light on dark and dark on light. */
 .home-mark {
-  position: fixed;
-  z-index: 240;
-  top: 16px;
-  left: clamp(20px, 4vw, 56px);
-  display: block;
-  padding: 6px;
-  margin: -6px;
-  mix-blend-mode: difference;
+  display: flex;
+  align-items: center;
+  flex: none;
   line-height: 0;
+  mix-blend-mode: difference;
 }
 .home-mark img {
   display: block;
   width: auto;
-  height: 52px;
+  height: 40px;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .home-mark:hover img {
   transform: scale(1.06);
 }
 .home-mark:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid currentColor;
   outline-offset: 2px;
 }
-.home-mark-space {
-  display: block;
-  flex: none;
-  width: 68px;
-  height: 52px;
-}
 @media (max-width: 600px) {
+  :root {
+    --header-h: 56px;
+  }
   .home-mark img {
-    height: 42px;
+    height: 32px;
   }
-  .home-mark-space {
-    width: 55px;
-    height: 42px;
+  .site-header {
+    gap: 12px !important;
   }
+  .site-header nav {
+    gap: 14px !important;
+    font-size: 0.66rem !important;
+    letter-spacing: 0.1em !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header {
+    transition: none;
+  }
+}
+/* Anchor targets land below the header instead of under it. */
+#work,
+#studio,
+#top {
+  scroll-margin-top: var(--header-h);
 }
 
 /* Custom cursor (components/Cursor.tsx). Only shown on mouse/trackpad devices. */
