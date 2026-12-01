@@ -6,9 +6,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 /**
- * The studio's M mark, fixed in the top-left corner of every page so visitors
- * can always get back to the homepage. White with `mix-blend-mode: difference`
- * (like the cursor), so it shows as white over dark areas and black over light.
+ * The studio's M mark, linking home, at the left of every page header (the
+ * header itself is sticky; see HeaderController). White with
+ * `mix-blend-mode: difference`, so it reads against light and dark headers.
  */
 export default function HomeMark() {
   const pathname = usePathname();

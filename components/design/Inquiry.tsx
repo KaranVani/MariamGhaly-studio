@@ -2,6 +2,7 @@
 
 import { Fragment } from "react";
 import Link from "next/link";
+import HomeMark from "@/components/HomeMark";
 import { useDesignLogic } from "@/lib/design-logic";
 import Logic from "./inquiry.logic";
 import "./inquiry.css";
@@ -12,8 +13,8 @@ export default function InquiryPage() {
   return (
     <div className="pg-inquiry" id="top" style={{ background: "#ece9e2", color: "#16150f", fontFamily: "var(--font-inter), system-ui, sans-serif", fontSize: "1rem", lineHeight: "1.6" }}>
 
-<header style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "24px clamp(20px, 4vw, 56px)" }}>
-<span className="home-mark-space" aria-hidden="true" />
+<header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "24px clamp(20px, 4vw, 56px)" }}>
+<HomeMark />
 <nav aria-label="Main" style={{ display: "flex", gap: "28px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
 <Link href="/gallery" style={{ textDecoration: "none", padding: "12px 0" }}>Gallery</Link>
