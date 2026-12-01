@@ -14,10 +14,11 @@ export default function OppoPage() {
 
 <header className="site-header" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "28px clamp(20px, 4vw, 56px)" }}>
 <HomeMark />
-<nav style={{ display: "flex", gap: "32px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
+<nav aria-label="Main" style={{ display: "flex", gap: "28px", fontSize: "0.72rem", letterSpacing: "0.18em", textTransform: "uppercase" }}>
 <Link href="/#work" style={{ textDecoration: "none", padding: "12px 0" }}>Work</Link>
+<Link href="/gallery" style={{ textDecoration: "none", padding: "12px 0" }}>Gallery</Link>
 <Link href="/#studio" style={{ textDecoration: "none", padding: "12px 0" }}>Studio</Link>
-<Link href="/contact" style={{ textDecoration: "none", padding: "12px 0" }}>Contact</Link>
+<Link href="/contact" style={{ textDecoration: "none", padding: "12px 0" }}>Inquire</Link>
 </nav>
 </header>
 <section id="top" style={{ padding: "clamp(48px, 9vw, 120px) clamp(20px, 4vw, 56px) 48px", display: "flex", flexDirection: "column", gap: "28px" }}>
